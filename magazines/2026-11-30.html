@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Wilderness Signal issue 208, November 30, 2026: Daily Hacker News intelligence for AI-native builders.">
+    <title>Wilderness Signal — November 30, 2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/issue.css">
+</head>
+<body>
+    <!-- ISSUE HEADER START -->
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="issue-site-header">
+        <div class="issue-shell issue-header-inner">
+            <a class="issue-brand" href="https://wildernesstudio.com/" target="_blank" rel="noopener" aria-label="Visit Wilderness Studio">
+
+<svg aria-hidden="true" viewBox="0 0 64 42" fill="none">
+    <path d="M4 38 24 4l8 14 7-10 21 30H4Z" fill="currentColor"></path>
+    <path d="M28 38c5-9 11-14 18-19-4 1-8 0-11-3 2 7 0 14-7 22Z" fill="var(--warm-white)"></path>
+    <path d="m23 19 4-7 4 8m13 0 3-5 5 7" stroke="var(--warm-white)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+
+                <span class="issue-wordmark"><span>Wilderness</span><span>Studio</span></span>
+            </a>
+            <nav class="issue-header-nav" aria-label="Issue navigation">
+                <a href="../index.html">Issue archive</a>
+                <a href="#toc">In this issue</a>
+            </nav>
+        </div>
+    </header>
+    <main id="main-content">
+        <section class="issue-hero" aria-labelledby="issue-title">
+            <div class="issue-shell issue-hero-layout">
+                <div>
+                    <p class="issue-kicker">A Wilderness Studio product · Issue 208</p>
+                    <h1 id="issue-title"><span>Wilderness</span><span>Signal</span></h1>
+                    <svg class="issue-stroke" viewBox="0 0 320 28" preserveAspectRatio="none" aria-hidden="true"><path d="M5 18 C74 5 148 24 226 12 C264 6 291 8 315 5"></path></svg>
+                </div>
+                <div class="issue-date-block">
+                    <span>Monday</span>
+                    <time datetime="2026-11-30">November 30, 2026</time>
+                    <p>Daily Hacker News intelligence for AI-native builders.</p>
+                </div>
+            </div>
+        </section>
+<!-- ISSUE HEADER END -->
+
+    <!-- TABLE OF CONTENTS -->
+    <section class="toc" id="toc" aria-labelledby="toc-title">
+        <h2 class="toc-header" id="toc-title">In This Issue</h2>
+        <nav aria-label="Stories in this issue">
+        <a href="#story-1" class="toc-item">
+            <span class="toc-num">01</span>
+            <span class="toc-title">People report Claude sabotages any ML-related projects/tasks ⚡</span>
+            <span class="toc-score">704 pts</span>
+        </a>
+        <a href="#story-2" class="toc-item">
+            <span class="toc-num">02</span>
+            <span class="toc-title">Post-quantum encryption adoption</span>
+            <span class="toc-score">385 pts</span>
+        </a>
+        <a href="#story-3" class="toc-item">
+            <span class="toc-num">03</span>
+            <span class="toc-title">Google Antigravity ACP using &quot;custom-agent&quot; consumes 4x quota per token</span>
+            <span class="toc-score">646 pts</span>
+        </a>
+        <a href="#story-4" class="toc-item">
+            <span class="toc-num">04</span>
+            <span class="toc-title">Why I can't sell you a €1 email inbox</span>
+            <span class="toc-score">934 pts</span>
+        </a>
+        <a href="#story-5" class="toc-item">
+            <span class="toc-num">05</span>
+            <span class="toc-title">Banned from Google?</span>
+            <span class="toc-score">839 pts</span>
+        </a>
+        <a href="#story-6" class="toc-item">
+            <span class="toc-num">06</span>
+            <span class="toc-title">Claude and I found a dwarf planet candidate ⚡</span>
+            <span class="toc-score">474 pts</span>
+        </a>
+        <a href="#story-7" class="toc-item">
+            <span class="toc-num">07</span>
+            <span class="toc-title">Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs</span>
+            <span class="toc-score">303 pts</span>
+        </a>
+        <a href="#story-8" class="toc-item">
+            <span class="toc-num">08</span>
+            <span class="toc-title">I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)</span>
+            <span class="toc-score">295 pts</span>
+        </a>
+        <a href="#story-9" class="toc-item">
+            <span class="toc-num">09</span>
+            <span class="toc-title">Anthropic has made a major breakthrough in theoretical cryptanalysis</span>
+            <span class="toc-score">593 pts</span>
+        </a>
+        <a href="#story-10" class="toc-item">
+            <span class="toc-num">10</span>
+            <span class="toc-title">Nearly 2B credentials exposed in a publicly accessible database</span>
+            <span class="toc-score">289 pts</span>
+        </a></nav>
+    </section>
+
+    <!-- STORIES -->
+
+    <section id="story-1" class="story" style="background:#FAF6F0;">
+        <div class="story-num">1</div>
+        <div class="story-content">
+            <div class="story-category">🔬 AI/ML Landscape</div>
+            <div class="flag">⚡ Highly Relevant</div>
+            <h2 class="story-title"><a href="https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/" target="_blank" rel="noopener">People report Claude sabotages any ML-related projects/tasks</a></h2>
+            <div class="story-summary-source">Source: Hacker News / Algolia context</div>
+        <p class="story-summary">Community discussion highlights: I’ve seen this repeatingly, too. It claims that fine-tuning wouldn’t help when discussing options, suggesting tests of the open-weight base model against Claude to determine “if the effort is worth it” up to burning GPU time “by mistake” Hard to believe that this is coincidence.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">New model releases are accelerating — the gap between SOTA announcements is shrinking from months to weeks. Rather than chasing every new release, focus on which models best fit your specific use cases. Run your own evaluations on tasks that matter to your workflow before switching.</p>
+    </div>
+
+
+    <div class="story-meta">
+        <span>reddit.com</span>
+        <span>·</span>
+        <span>704 pts</span>
+        <span>·</span>
+        <span>228 comments</span>
+        <span>·</span>
+        <span>by nvmdbljstm</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50698797" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-2" class="story" style="background:#F5F1EA;">
+        <div class="story-num">2</div>
+        <div class="story-content">
+            <div class="story-category">🔒 Security &amp; Privacy</div>
+
+            <h2 class="story-title"><a href="https://radar.cloudflare.com/post-quantum" target="_blank" rel="noopener">Post-quantum encryption adoption</a></h2>
+            <div class="story-summary-source">Source: Hacker News / Algolia context</div>
+        <p class="story-summary">Community discussion highlights: Only 28.7% of the origins supporting it is surprisingly low. I'd expected it to be a lot higher given that it's pretty much automatic if you're running any modern web server and OS. Is it a handful of big providers with millions of domains or a long tail of independent websites with outdated operating systems / lack of TLS entirely?</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">AI-augmented workflows are maturing from demos to production tools. The key differentiator is not raw capability but integration quality — how seamlessly a tool fits into existing processes. Prototype with a real task from your backlog before committing to adoption.</p>
+    </div>
+
+
+    <div class="story-meta">
+        <span>radar.cloudflare.com</span>
+        <span>·</span>
+        <span>385 pts</span>
+        <span>·</span>
+        <span>199 comments</span>
+        <span>·</span>
+        <span>by mfiguiere</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://radar.cloudflare.com/post-quantum" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50693569" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-3" class="story" style="background:#FBF3F0;">
+        <div class="story-num">3</div>
+        <div class="story-content">
+            <div class="story-category">🔬 AI/ML Landscape</div>
+
+            <h2 class="story-title"><a href="https://github.com/google-antigravity/antigravity-cli/issues/1890" target="_blank" rel="noopener">Google Antigravity ACP using &quot;custom-agent&quot; consumes 4x quota per token</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">[Bug]: agy acp --agent &lt;custom-agent&gt; consumes 4x Gemini quota per token in 1.5.17 vs 1.5.16 · Issue #1890 · google-antigravity/antigravity-cli · GitHub You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">Authentication and authorization vulnerabilities remain one of the most exploited attack surfaces. Review your OAuth implementations, token scoping, and third-party integration permissions. A single misconfigured scope can cascade into a full platform compromise.</p>
+    </div>
+
+
+    <div class="story-meta">
+        <span>github.com</span>
+        <span>·</span>
+        <span>646 pts</span>
+        <span>·</span>
+        <span>316 comments</span>
+        <span>·</span>
+        <span>by bloopernova</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://github.com/google-antigravity/antigravity-cli/issues/1890" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50686688" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-4" class="story" style="background:#F4F6F0;">
+        <div class="story-num">4</div>
+        <div class="story-content">
+            <div class="story-category">🛠 Developer Tooling</div>
+
+            <h2 class="story-title"><a href="https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/" target="_blank" rel="noopener">Why I can't sell you a €1 email inbox</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">Why I can't sell you a €1 email inbox Skip to main content For the past few days, I've been building something I was really excited about: email inboxes for Magic Pages customers. Just an address at your own domain, an inbox you can open on your phone, with servers running in Europe, for €1 a month. The idea came from something that has bugged me for a while. For me, that's just how email works.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">This story resonated strongly with the technical community (934 points), suggesting it touches a widely-felt concern or marks a notable shift. High-engagement stories often precede broader industry changes — monitor downstream effects on tooling, policy, or market dynamics.</p>
+    </div>
+
+
+    <div class="story-meta">
+        <span>jannis.io</span>
+        <span>·</span>
+        <span>934 pts</span>
+        <span>·</span>
+        <span>437 comments</span>
+        <span>·</span>
+        <span>by amaccuish</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50690685" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-5" class="story" style="background:#F8F4EC;">
+        <div class="story-num">5</div>
+        <div class="story-content">
+            <div class="story-category">🎨 Creative Tools</div>
+
+            <h2 class="story-title"><a href="https://bannedfromgoogle.com/" target="_blank" rel="noopener">Banned from Google?</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">bannedfromgoogle — Replace the Google services you depend on Independent guide · no account access needed An appeal is worth filing, but it is not a continuity plan. bannedfromgoogle gives you
+			step-by-step migration paths for Gmail, sign-in, passwords, photos, and every other Google
+			dependency — whether you are already locked out or planning ahead. These five dependencies decide whether you keep control of email, logins, and your phone
+				number.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">This story resonated strongly with the technical community (839 points), suggesting it touches a widely-felt concern or marks a notable shift. High-engagement stories often precede broader industry changes — monitor downstream effects on tooling, policy, or market dynamics.</p>
+    </div>
+
+
+    <div class="story-meta">
+        <span>bannedfromgoogle.com</span>
+        <span>·</span>
+        <span>839 pts</span>
+        <span>·</span>
+        <span>372 comments</span>
+        <span>·</span>
+        <span>by ondas</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://bannedfromgoogle.com/" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50693315" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-6" class="story" style="background:#F0F2F5;">
+        <div class="story-num">6</div>
+        <div class="story-content">
+            <div class="story-category">🔬 AI/ML Landscape</div>
+            <div class="flag">⚡ Highly Relevant</div>
+            <h2 class="story-title"><a href="https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate" target="_blank" rel="noopener">Claude and I found a dwarf planet candidate</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">Claude and I Found a Dwarf Planet Candidate Claude and I Found a Dwarf Planet Candidate It's the ~50th largest known object in our entire solar system. Claude and I found a dwarf planet candidate. It's the ~50th largest known object in our entire solar system.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">With 474 points on HN, this signals growing interest in the space. While not yet mainstream, topics at this engagement level often represent emerging trends worth tracking. Set a reminder to revisit this topic in 3-6 months to see how it evolved.</p>
+    </div>
+
+
+    <div class="story-meta">
+        <span>joshuawolk.com</span>
+        <span>·</span>
+        <span>474 pts</span>
+        <span>·</span>
+        <span>173 comments</span>
+        <span>·</span>
+        <span>by nhatcher</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50693649" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-7" class="story" style="background:#F7F3EB;">
+        <div class="story-num">7</div>
+        <div class="story-content">
+            <div class="story-category">🛠 Developer Tooling</div>
+
+            <h2 class="story-title"><a href="https://github.com/QuixiAI/nvdriver" target="_blank" rel="noopener">Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">The open-source ecosystem thrives on community trust and transparency. When evaluating OSS tools, look beyond stars and downloads — examine commit velocity, maintainer responsiveness, and license terms. A smaller but actively maintained project often outperforms popular but stagnating alternatives.</p>
+    </div>
+
+
+    <div class="story-meta">
+        <span>github.com</span>
+        <span>·</span>
+        <span>303 pts</span>
+        <span>·</span>
+        <span>214 comments</span>
+        <span>·</span>
+        <span>by rreyes1979</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://github.com/QuixiAI/nvdriver" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50698903" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-8" class="story" style="background:#F3F0F8;">
+        <div class="story-num">8</div>
+        <div class="story-content">
+            <div class="story-category">🔬 AI/ML Landscape</div>
+
+            <h2 class="story-title"><a href="https://weights-as-code.pages.dev/" target="_blank" rel="noopener">I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">A Language Model Architecture Whose Initial Weights an LLM Can Write as Code An LLM writes the program that fills 97% of a language model's stored weights with corpus statistics, with no gradient step. Gradient descent trains only a 103M-parameter network on top, and the model supports continual knowledge updates without training . An LLM writes a program P that compiles a text corpus D into frozen sparse tables T = P ( D ). The Transformer reads the tables at every position, through an Engram block
+    after its fourth layer and through gated fusion with its output logits, and only the network is trained.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">Hardware choices compound over years of daily use. When evaluating developer machines, prioritize repairability, upgrade paths, and ecosystem alignment over raw specs. A repairable laptop with good Linux support may deliver better long-term value than a sealed ultra-premium device.</p>
+    </div>
+
+
+    <div class="story-meta">
+        <span>weights-as-code.pages.dev</span>
+        <span>·</span>
+        <span>295 pts</span>
+        <span>·</span>
+        <span>88 comments</span>
+        <span>·</span>
+        <span>by umjunsik132</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://weights-as-code.pages.dev/" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50699217" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-9" class="story" style="background:#F0F5F4;">
+        <div class="story-num">9</div>
+        <div class="story-content">
+            <div class="story-category">🔭 Science &amp; Research</div>
+
+            <h2 class="story-title"><a href="https://twitter.com/AndrewCurran_/status/2127127873802911864" target="_blank" rel="noopener">Anthropic has made a major breakthrough in theoretical cryptanalysis</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">Andrew Curran on X: &quot;Anthropic has made a major breakthrough in theoretical cryptanalysis. The results were presented less than two weeks ago, on November 17th, at an invitation-only gathering called the Lattice Frontier Workshop - convened behind closed doors at MIT CSAIL, with NIST’s post-quantum… / X Andrew Curran on X: &quot;Anthropic has made a major breakthrough in theoretical cryptanalysis. The results were presented less than two weeks ago, on November 17th, at an invitation-only gathering called the Lattice Frontier Workshop - convened behind closed doors at MIT CSAIL, with NIST’s post-quantum standards specialists sitting on a Day 1 panel on 'Responsible (Non)Disclosure.' On Day 2 at noon, the schedule listed a thirty-minute panel titled 'Understanding the Anthropic results.' That line has now been scrubbed and simply reads 'Discussion.' I will post screenshots below. Yesterday, a brand-new 21-member body called the Cryptography Incident Review Group (screenshot below) went live with a single placeholder URL: 'Forthcoming statement.' Every single academic organizer, host, and speaker named on the MIT workshop schedule - 14 of 14 - is a founding member of this new group.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">This story resonated strongly with the technical community (593 points), suggesting it touches a widely-felt concern or marks a notable shift. High-engagement stories often precede broader industry changes — monitor downstream effects on tooling, policy, or market dynamics.</p>
+    </div>
+
+
+    <div class="story-meta">
+        <span>twitter.com</span>
+        <span>·</span>
+        <span>593 pts</span>
+        <span>·</span>
+        <span>509 comments</span>
+        <span>·</span>
+        <span>by bifftastic</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://twitter.com/AndrewCurran_/status/2127127873802911864" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50691466" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-10" class="story" style="background:#EDEBE5;">
+        <div class="story-num">10</div>
+        <div class="story-content">
+            <div class="story-category">🔒 Security &amp; Privacy</div>
+
+            <h2 class="story-title"><a href="https://www.expressvpn.com/research/2billion-credentials-exposed" target="_blank" rel="noopener">Nearly 2B credentials exposed in a publicly accessible database</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">2 Billion Credentials Exposed in Massive Database Leak Nearly 2 billion credentials exposed in a publicly accessible database Cybersecurity Researcher Jeremiah Fowler uncovered a data leak involving two billion credentials from what appears to be an illicit underground marketplace or possibly a legitimate research dataset and shared his findings with ExpressVPN . We are publishing his report to help the public stay informed and protected as part of our ongoing effort to make the web a safer place . I recently discovered a publicly exposed database that was neither password-protected nor encrypted.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">Authentication and authorization vulnerabilities remain one of the most exploited attack surfaces. Review your OAuth implementations, token scoping, and third-party integration permissions. A single misconfigured scope can cascade into a full platform compromise.</p>
+    </div>
+
+
+    <div class="story-meta">
+        <span>expressvpn.com</span>
+        <span>·</span>
+        <span>289 pts</span>
+        <span>·</span>
+        <span>155 comments</span>
+        <span>·</span>
+        <span>by basilgohar</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://www.expressvpn.com/research/2billion-credentials-exposed" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50690043" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+
+    <!-- ISSUE FOOTER START -->
+    </main>
+    <nav class="edition-navigation issue-shell" aria-label="Previous and next issues">
+        <a class="issue-nav-link" href="2026-11-29.html">
+        <small>Previous issue</small>
+        <strong>← November 29, 2026</strong>
+    </a>
+        <span class="issue-nav-link is-disabled"><small>Next issue</small><strong>Latest published issue</strong></span>
+    </nav>
+    <footer class="issue-footer">
+        <div class="issue-shell issue-footer-inner">
+            <div>
+                <div class="issue-footer-brand">
+<svg aria-hidden="true" viewBox="0 0 64 42" fill="none">
+    <path d="M4 38 24 4l8 14 7-10 21 30H4Z" fill="currentColor"></path>
+    <path d="M28 38c5-9 11-14 18-19-4 1-8 0-11-3 2 7 0 14-7 22Z" fill="var(--warm-white)"></path>
+    <path d="m23 19 4-7 4 8m13 0 3-5 5 7" stroke="var(--warm-white)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+<span>Wilderness Studio</span></div>
+                <p>Wilderness Signal · Daily Hacker News intelligence for AI-native builders.</p>
+            </div>
+            <div class="issue-footer-signature">
+                <strong>Experience leads. AI amplifies.</strong>
+                <a href="https://wildernesstudio.com/" target="_blank" rel="noopener">wildernesstudio.com ↗</a>
+            </div>
+        </div>
+    </footer>
+<!-- ISSUE FOOTER END -->
+</body>
+</html>
