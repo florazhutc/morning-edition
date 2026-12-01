@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Wilderness Signal issue 209, December 01, 2026: Daily Hacker News intelligence for AI-native builders.">
+    <title>Wilderness Signal — December 01, 2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/issue.css">
+</head>
+<body>
+    <!-- ISSUE HEADER START -->
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="issue-site-header">
+        <div class="issue-shell issue-header-inner">
+            <a class="issue-brand" href="https://wildernesstudio.com/" target="_blank" rel="noopener" aria-label="Visit Wilderness Studio">
+
+<svg aria-hidden="true" viewBox="0 0 64 42" fill="none">
+    <path d="M4 38 24 4l8 14 7-10 21 30H4Z" fill="currentColor"></path>
+    <path d="M28 38c5-9 11-14 18-19-4 1-8 0-11-3 2 7 0 14-7 22Z" fill="var(--warm-white)"></path>
+    <path d="m23 19 4-7 4 8m13 0 3-5 5 7" stroke="var(--warm-white)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+
+                <span class="issue-wordmark"><span>Wilderness</span><span>Studio</span></span>
+            </a>
+            <nav class="issue-header-nav" aria-label="Issue navigation">
+                <a href="../index.html">Issue archive</a>
+                <a href="#toc">In this issue</a>
+            </nav>
+        </div>
+    </header>
+    <main id="main-content">
+        <section class="issue-hero" aria-labelledby="issue-title">
+            <div class="issue-shell issue-hero-layout">
+                <div>
+                    <p class="issue-kicker">A Wilderness Studio product · Issue 209</p>
+                    <h1 id="issue-title"><span>Wilderness</span><span>Signal</span></h1>
+                    <svg class="issue-stroke" viewBox="0 0 320 28" preserveAspectRatio="none" aria-hidden="true"><path d="M5 18 C74 5 148 24 226 12 C264 6 291 8 315 5"></path></svg>
+                </div>
+                <div class="issue-date-block">
+                    <span>Tuesday</span>
+                    <time datetime="2026-12-01">December 01, 2026</time>
+                    <p>Daily Hacker News intelligence for AI-native builders.</p>
+                </div>
+            </div>
+        </section>
+<!-- ISSUE HEADER END -->
+
+    <!-- TABLE OF CONTENTS -->
+    <section class="toc" id="toc" aria-labelledby="toc-title">
+        <h2 class="toc-header" id="toc-title">In This Issue</h2>
+        <nav aria-label="Stories in this issue">
+        <a href="#story-1" class="toc-item">
+            <span class="toc-num">01</span>
+            <span class="toc-title">Nvdriver Introduces Clean-Room, Open-Source Rust Linux Kernel Driver for Nvidia GPUs</span>
+            <span class="toc-score">922 pts</span>
+        </a>
+        <a href="#story-2" class="toc-item">
+            <span class="toc-num">02</span>
+            <span class="toc-title">Claude's Shorter Prompt Cache Increases API Costs During Pauses ⚡</span>
+            <span class="toc-score">314 pts</span>
+        </a>
+        <a href="#story-3" class="toc-item">
+            <span class="toc-num">03</span>
+            <span class="toc-title">Hetzner Launches Inference API for Open-Weight AI Models</span>
+            <span class="toc-score">527 pts</span>
+        </a>
+        <a href="#story-4" class="toc-item">
+            <span class="toc-num">04</span>
+            <span class="toc-title">Amazon Introduces Ergo, a Fast and Cost-Effective Model for Agentic Workflows</span>
+            <span class="toc-score">805 pts</span>
+        </a>
+        <a href="#story-5" class="toc-item">
+            <span class="toc-num">05</span>
+            <span class="toc-title">Anthropic Assesses Quantum Attacks on Lattice Cryptography</span>
+            <span class="toc-score">800 pts</span>
+        </a>
+        <a href="#story-6" class="toc-item">
+            <span class="toc-num">06</span>
+            <span class="toc-title">Best Buy Resumes Selling 4K UHD Blu-ray Discs In Stores</span>
+            <span class="toc-score">682 pts</span>
+        </a>
+        <a href="#story-7" class="toc-item">
+            <span class="toc-num">07</span>
+            <span class="toc-title">Ty 1.0 Released: A Fast, Rust-Based Python Type Checker and Language Server</span>
+            <span class="toc-score">375 pts</span>
+        </a>
+        <a href="#story-8" class="toc-item">
+            <span class="toc-num">08</span>
+            <span class="toc-title">GoModel: Open-Source AI Gateway Gains Traction as LiteLLM Alternative</span>
+            <span class="toc-score">57 pts</span>
+        </a>
+        <a href="#story-9" class="toc-item">
+            <span class="toc-num">09</span>
+            <span class="toc-title">Cloudflare Affirms Post-Quantum Cryptography Remains Secure Despite New Cryptanalytic Research</span>
+            <span class="toc-score">228 pts</span>
+        </a>
+        <a href="#story-10" class="toc-item">
+            <span class="toc-num">10</span>
+            <span class="toc-title">Draftmux: A GUI for Polishing AI Agent Text Output</span>
+            <span class="toc-score">195 pts</span>
+        </a></nav>
+    </section>
+
+    <!-- STORIES -->
+
+    <section id="story-1" class="story" style="background:#FAF6F0;">
+        <div class="story-num">1</div>
+        <div class="story-content">
+            <div class="story-category">Hardware &amp; Drivers 🖥️</div>
+
+            <h2 class="story-title"><a href="https://github.com/QuixiAI/nvdriver" target="_blank" rel="noopener">Nvdriver Introduces Clean-Room, Open-Source Rust Linux Kernel Driver for Nvidia GPUs</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">Nvdriver offers a new, independent open-source Linux kernel driver for Nvidia GPUs, developed in Rust using a clean-room approach. This initiative aims to provide an alternative to proprietary drivers, potentially improving compatibility and control for Linux users. The project's methodology, particularly the clean-room claim and reported use of LLMs, sparks significant discussion regarding its feasibility and implications for driver development.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">The community expresses both excitement and skepticism regarding Nvdriver. Many question the practicalities and legality of a clean-room implementation for complex GPU hardware, especially with the author's admission of using LLMs in development. Comparisons are drawn to NVIDIA's own open-source kernel modules, with users seeking clarification on the differences. There's strong interest in the driver's potential to support older GPUs and improve the Linux experience, despite concerns about its development methodology.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>github.com</span>
+        <span>·</span>
+        <span>922 pts</span>
+        <span>·</span>
+        <span>457 comments</span>
+        <span>·</span>
+        <span>by rreyes1979</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://github.com/QuixiAI/nvdriver" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50698903" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-2" class="story" style="background:#F5F1EA;">
+        <div class="story-num">2</div>
+        <div class="story-content">
+            <div class="story-category">💰 AI Costs</div>
+            <div class="flag">⚡ Highly Relevant</div>
+            <h2 class="story-title"><a href="https://www.requesty.ai/blog/claude-5-minute-prompt-cache" target="_blank" rel="noopener">Claude's Shorter Prompt Cache Increases API Costs During Pauses</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses | Requesty 01 The one line missing from every pricing table 02 A cliff at 5 minutes versus a cliff at 30 03 Minutes five through ten cost more than overnight breaks 04 Two models at $2 per million tokens, 34x apart on a coffee break</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">Claude's 5-minute prompt cache, significantly shorter than GPT's 30-minute cache, introduces a hidden cost for API users. Pauses exceeding this duration necessitate re-processing the entire prompt context, leading to increased token consumption and higher expenses. This crucial detail, often absent from standard pricing tables, disproportionately affects workflows with intermittent activity.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">The community expresses surprise and concern over Anthropic's 5-minute API cache, noting that common development tasks often exceed this duration. Users clarify that subscription plans typically offer a longer 1-hour cache for main conversations, though subagents remain at 5 minutes. Suggestions include using 'keep-alive' pings to reset the cache timer or exploring client-side storage of KV cache blobs. There's a consensus that cache duration is a vital, yet often undisclosed, factor in AI API cost estimation.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>requesty.ai</span>
+        <span>·</span>
+        <span>314 pts</span>
+        <span>·</span>
+        <span>140 comments</span>
+        <span>·</span>
+        <span>by danvdb</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://www.requesty.ai/blog/claude-5-minute-prompt-cache" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50717029" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-3" class="story" style="background:#FBF3F0;">
+        <div class="story-num">3</div>
+        <div class="story-content">
+            <div class="story-category">AI Services 🤖</div>
+
+            <h2 class="story-title"><a href="https://www.hetzner.com/ai/inference-api/" target="_blank" rel="noopener">Hetzner Launches Inference API for Open-Weight AI Models</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">We noticed you're browsing from a different part of the world. Switch to settings tailored to your location? Keep full control with the Hetzner Inference API. Use the latest open-weight models at transparent prices with zero data retention. Get started with AI inference Read the docs</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">Hetzner has introduced an Inference API, providing access to open-weight AI models with transparent pricing and a zero-data-retention policy. This service aims to cater to companies, particularly in Europe, seeking a reliable and compliant inference partner. The offering leverages Hetzner's established reputation to compete in the growing AI inference market.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">The community generally views Hetzner's Inference API as a positive development, especially for European companies seeking an EU-only partner and leveraging Hetzner's existing credibility. Users appreciate the simplified interface, clear pricing (including cached vs. non-cached), and the availability of specific models like Kolibri 1 without upfront commitments. However, some users express concerns about the pricing, noting it may not be as competitive as other European providers for certain models, and question the absence of smaller models offered during the beta phase. There are also mentions of recent service outages and poor customer support experiences with other Hetzner offerings, raising doubts for some long-term customers.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>hetzner.com</span>
+        <span>·</span>
+        <span>527 pts</span>
+        <span>·</span>
+        <span>174 comments</span>
+        <span>·</span>
+        <span>by PaoloBarbolini</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://www.hetzner.com/ai/inference-api/" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50712416" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-4" class="story" style="background:#F4F6F0;">
+        <div class="story-num">4</div>
+        <div class="story-content">
+            <div class="story-category">AI/ML 🤖</div>
+
+            <h2 class="story-title"><a href="https://www.aboutamazon.com/amazon-ergo" target="_blank" rel="noopener">Amazon Introduces Ergo, a Fast and Cost-Effective Model for Agentic Workflows</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">Introducing Amazon Ergo: A fast, cost-effective open-weights model A fast, cost-effective frontier open-weights model for software engineering and agentic workflows. Written by Amazon Frontier Model Research (FMR) Today we are introducing Amazon Ergo, an agentic reasoning model built for real-world work. We’ve designed Ergo to excel at enterprise agent and software development work while being one of the fastest and lowest-cost models available today.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">Amazon's Frontier Model Research has released Ergo, a new model optimized for agentic workflows and software development. It is positioned as a highly efficient and cost-effective solution, boasting impressive speed and low operational costs for enterprise applications.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">The community immediately questioned Ergo's 'open-weights' claim, citing license restrictions against modifying weights to disable refusals. Despite a seemingly vanilla architecture, users noted impressive benchmarks, high speed (over 400 tokens/second), and competitive pricing on Amazon Bedrock, with some calling it the 'Toyota Corolla of AI models' for its reliable performance. However, some early assessments suggest it may not be as intelligent as implied.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>aboutamazon.com</span>
+        <span>·</span>
+        <span>805 pts</span>
+        <span>·</span>
+        <span>346 comments</span>
+        <span>·</span>
+        <span>by mtw14</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://www.aboutamazon.com/amazon-ergo" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50718402" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-5" class="story" style="background:#F8F4EC;">
+        <div class="story-num">5</div>
+        <div class="story-content">
+            <div class="story-category">🔒 Cryptography Research</div>
+
+            <h2 class="story-title"><a href="https://cirg.org/statements/1/" target="_blank" rel="noopener">Anthropic Assesses Quantum Attacks on Lattice Cryptography</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">Initial Assessment of Anthropic’s Findings on Lattice Cryptography — CIRG On November 16th, Anthropic shared with several of us a collection of mathematical results about lattice cryptography , a leading category of “post-quantum” cryptography (PQC) — the term for cryptosystems meant to be secure against attacks by future quantum computers. We welcome cryptographic research of this kind by frontier AI labs, with responsible disclosure of the results. Anthropic’s findings relate to two flavors of lattices: structured ones and unstructured ones. A family of structured lattices called module lattices forms the basis of several NIST PQC standards.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">Anthropic's research explores the vulnerability of lattice cryptography, particularly structured lattices, to future quantum attacks. While the findings indicate a theoretical 'galactic algorithm' for quantum computers that could break much larger versions of some PQC algorithms, they do not compromise current NIST PQC standards or improve classical attacks. This research highlights the ongoing need for diverse post-quantum cryptographic designs and responsible disclosure from AI labs.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">The community notes that the actual findings are less severe than initial rumors suggested, with no current NIST security targets theoretically broken. While Anthropic's research identifies a theoretical quantum shortcut for structured lattices, it doesn't improve classical attacks or quantum attacks on unstructured lattices, and is not practically executable today. There's a consensus on the importance of responsible disclosure and a call for NIST to prioritize standardizing more diverse post-quantum cryptosystems.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>cirg.org</span>
+        <span>·</span>
+        <span>800 pts</span>
+        <span>·</span>
+        <span>435 comments</span>
+        <span>·</span>
+        <span>by nwcs</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://cirg.org/statements/1/" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50707834" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-6" class="story" style="background:#F0F2F5;">
+        <div class="story-num">6</div>
+        <div class="story-content">
+            <div class="story-category">Retail &amp; Entertainment 💿</div>
+
+            <h2 class="story-title"><a href="https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/" target="_blank" rel="noopener">Best Buy Resumes Selling 4K UHD Blu-ray Discs In Stores</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">'The Odyssey' Was Not a One-Off; Best Buy Putting 4K UHD Discs Back on Store Shelves - Media Play News Three years after taking movie discs off store shelves, Best Buy is selling 4K Ultra HD Blu-rays again in a move that started with Christopher Nolan’s The Odyssey . CEO Jason Bonfig confirmed the decision during the consumer electronics chain’s Nov. “Growing collector interest in physical media led us to launch new immersive music shops in 14 stores this month and bring in 4K UHD new release movies back to most of our stores,” Bonfig said. Eddie Cunningham, president of disc distributor Studio Distribution Services, welcomes the news.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">Best Buy's decision to reintroduce 4K UHD Blu-ray discs to its shelves signals a strategic response to a niche but growing collector interest in physical media. This move suggests a potential counter-trend to the prevailing dominance of streaming, acknowledging that a segment of consumers prioritizes superior audio-visual quality and ownership over digital convenience. It also highlights the enduring appeal of physical formats for dedicated enthusiasts.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">The community largely views physical media as a response to the shortcomings of streaming, citing superior quality (no visible compression artifacts) and better ownership rights compared to DRM-laden digital platforms. Some commenters expressed regret over Best Buy's previous disposal of disc stock, while others drew parallels to the resurgence of vinyl records. Discussions also touched on technical challenges like DRM issues with 4K PC playback and ideas for community-based disc swapping clubs.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>mediaplaynews.com</span>
+        <span>·</span>
+        <span>682 pts</span>
+        <span>·</span>
+        <span>557 comments</span>
+        <span>·</span>
+        <span>by kartik147</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50707866" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-7" class="story" style="background:#F7F3EB;">
+        <div class="story-num">7</div>
+        <div class="story-content">
+            <div class="story-category">Python Development 🐍</div>
+
+            <h2 class="story-title"><a href="https://astral.sh/blog/ty-1.0" target="_blank" rel="noopener">Ty 1.0 Released: A Fast, Rust-Based Python Type Checker and Language Server</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">ty 1.0: an extremely fast Python type checker and language server TL;DR: ty is an extremely fast Python type checker and
+language server, written in Rust, and designed as an alternative to tools like mypy, Pyright, and
+Pyrefly. Today, we're announcing the 1.0 release of ty . ty is now the default and most widely-deployed type checker at
+OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to
+ty resulted in a median 24x speedup and 73% reduction in peak memory usage .</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">Ty 1.0, a Python type checker and language server written in Rust, has been released, promising significant performance improvements over existing tools. Internally, it achieved a median 24x speedup and 73% reduction in peak memory usage, leading to its adoption at OpenAI for large-scale Python codebases. This positions Ty as a strong alternative in the Python type checking ecosystem.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Community discussion highlights Ty's impressive speed, with some users reporting positive experiences switching from Pyright. However, some developers note challenges with Python typing in complex codebases, particularly concerning metaprogramming and framework-specific behaviors like those in Django, where type-friendliness may require code adjustments. There's also curiosity about its comparison to Pyrefly and a minor critique regarding the clarity of the release announcement's benchmarks and documentation. Additionally, users should be aware that Ty requires the use of virtual environments as it does not search for modules in default user-local site-packages.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>astral.sh</span>
+        <span>·</span>
+        <span>375 pts</span>
+        <span>·</span>
+        <span>93 comments</span>
+        <span>·</span>
+        <span>by burntsushi</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://astral.sh/blog/ty-1.0" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50717444" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-8" class="story" style="background:#F3F0F8;">
+        <div class="story-num">8</div>
+        <div class="story-content">
+            <div class="story-category">AI/ML Tools 🛠️</div>
+
+            <h2 class="story-title"><a href="https://gomodel.enterpilot.io/" target="_blank" rel="noopener">GoModel: Open-Source AI Gateway Gains Traction as LiteLLM Alternative</a></h2>
+            <div class="story-summary-source">Source: Hacker News post</div>
+        <p class="story-summary">In April 2026 I launched GoModel on HN. GoModel was 4-month-old project those days and nobody used it in prod. I'm grateful for the warm and enthusiastic reactions. Today GoModel has 145K+ docker pulls, 45+ contributors. Some companies decided to migrate from LiteLLM or OmniRoute. Wait - what is AI gateway ? It's software for governing AI - you route all your traffic through it, and you can measure every dollar spend, observe every request, set-up budgets, rate limits, or block anything with guardrails. Also, with an AI gateway you can talk to all providers / models with one dialect - OpenAI-c</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">An AI gateway centralizes AI traffic management, offering features like cost tracking, request observation, and unified API access across various models. GoModel, an open-source alternative to tools like LiteLLM, has seen significant adoption, evidenced by its substantial Docker pulls and contributor base. This growth suggests a rising demand for robust, open-source solutions in AI governance.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">The community expresses interest in comparing GoModel to alternative AI gateway solutions like Relay, Bifrost, and agentgateway. Users highlight the value of its debugging capabilities for LLM agent interactions, with some reporting positive experiences after adoption. There is also curiosity about competitors' technology choices, such as LiteLLM's potential migration to Rust.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>gomodel.enterpilot.io</span>
+        <span>·</span>
+        <span>57 pts</span>
+        <span>·</span>
+        <span>31 comments</span>
+        <span>·</span>
+        <span>by santiago-pl</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://gomodel.enterpilot.io/" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50715415" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-9" class="story" style="background:#F0F5F4;">
+        <div class="story-num">9</div>
+        <div class="story-content">
+            <div class="story-category">🔐 Cryptography</div>
+
+            <h2 class="story-title"><a href="https://blog.cloudflare.com/pq-is-still-safe/" target="_blank" rel="noopener">Cloudflare Affirms Post-Quantum Cryptography Remains Secure Despite New Cryptanalytic Research</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">Post-quantum cryptography is still safe | Cloudflare Blog Skip to content</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">Cloudflare's blog post asserts the continued safety of post-quantum cryptography, specifically ML-KEM, in light of recent cryptanalytic advancements. While acknowledging these advancements as significant, the article maintains that they do not indicate a fundamental flaw in current post-quantum standards. This position aims to reassure users about the robustness of these new cryptographic systems.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">The community expresses skepticism regarding the long-term safety of post-quantum cryptography, particularly ML-KEM, given the emergence of new cryptanalytic techniques. Commenters question whether a quasipolynomial solver, even if currently impractical, represents a fundamental flaw and if ML-KEM is still the appropriate choice for migration. There is a general sentiment of unease about the 'for now' safety assurances, with some users no longer believing anything is truly safe.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>blog.cloudflare.com</span>
+        <span>·</span>
+        <span>228 pts</span>
+        <span>·</span>
+        <span>39 comments</span>
+        <span>·</span>
+        <span>by soheilpro</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://blog.cloudflare.com/pq-is-still-safe/" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50709585" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-10" class="story" style="background:#EDEBE5;">
+        <div class="story-num">10</div>
+        <div class="story-content">
+            <div class="story-category">AI Tools 🤖</div>
+
+            <h2 class="story-title"><a href="https://draftmux.raine.dev/" target="_blank" rel="noopener">Draftmux: A GUI for Polishing AI Agent Text Output</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">Draftmux: polish what your agent writes before it goes out Polish what your agent writes before it goes out Apple silicon, macOS 11 or later · Linux · Windows On macOS, after installing the download, choose Draftmux › Install Command Line Tool… so Pi and Claude Code can run draftmux . $ curl -fsSL https://raw.githubusercontent.com/raine/draftmux/main/install.sh | sh</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">Draftmux offers a dedicated graphical interface for refining text generated by AI coding agents, addressing the common challenge of AI output often retaining an 'unmistakably AI' style. This tool acknowledges the ongoing need for human oversight and refinement in AI-assisted writing, particularly for nuanced or public-facing communications. It aims to streamline the process of transforming raw AI drafts into polished prose.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Community reception is mixed, with some users questioning the necessity of a dedicated tool, preferring to achieve desired text quality through advanced prompting or existing AI language-style skills. Concerns were raised about the potential degradation of human writing skills due to over-reliance on such tools. However, specific design choices, like forking sessions for drafting, were praised for preventing context bloat. Users also shared alternative methods, including generating HTML for annotations or utilizing other text-polishing tools and skills.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>draftmux.raine.dev</span>
+        <span>·</span>
+        <span>195 pts</span>
+        <span>·</span>
+        <span>92 comments</span>
+        <span>·</span>
+        <span>by rane</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://draftmux.raine.dev/" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50713581" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+
+    <!-- ISSUE FOOTER START -->
+    </main>
+    <nav class="edition-navigation issue-shell" aria-label="Previous and next issues">
+        <a class="issue-nav-link" href="2026-11-30.html">
+        <small>Previous issue</small>
+        <strong>← November 30, 2026</strong>
+    </a>
+        <span class="issue-nav-link is-disabled"><small>Next issue</small><strong>Latest published issue</strong></span>
+    </nav>
+    <footer class="issue-footer">
+        <div class="issue-shell issue-footer-inner">
+            <div>
+                <div class="issue-footer-brand">
+<svg aria-hidden="true" viewBox="0 0 64 42" fill="none">
+    <path d="M4 38 24 4l8 14 7-10 21 30H4Z" fill="currentColor"></path>
+    <path d="M28 38c5-9 11-14 18-19-4 1-8 0-11-3 2 7 0 14-7 22Z" fill="var(--warm-white)"></path>
+    <path d="m23 19 4-7 4 8m13 0 3-5 5 7" stroke="var(--warm-white)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+<span>Wilderness Studio</span></div>
+                <p>Wilderness Signal · Daily Hacker News intelligence for AI-native builders.</p>
+            </div>
+            <div class="issue-footer-signature">
+                <strong>Experience leads. AI amplifies.</strong>
+                <a href="https://wildernesstudio.com/" target="_blank" rel="noopener">wildernesstudio.com ↗</a>
+            </div>
+        </div>
+    </footer>
+<!-- ISSUE FOOTER END -->
+</body>
+</html>
