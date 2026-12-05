@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Wilderness Signal issue 212, December 05, 2026: Daily Hacker News intelligence for AI-native builders.">
+    <title>Wilderness Signal — December 05, 2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/issue.css">
+</head>
+<body>
+    <!-- ISSUE HEADER START -->
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="issue-site-header">
+        <div class="issue-shell issue-header-inner">
+            <a class="issue-brand" href="https://wildernesstudio.com/" target="_blank" rel="noopener" aria-label="Visit Wilderness Studio">
+
+<svg aria-hidden="true" viewBox="0 0 64 42" fill="none">
+    <path d="M4 38 24 4l8 14 7-10 21 30H4Z" fill="currentColor"></path>
+    <path d="M28 38c5-9 11-14 18-19-4 1-8 0-11-3 2 7 0 14-7 22Z" fill="var(--warm-white)"></path>
+    <path d="m23 19 4-7 4 8m13 0 3-5 5 7" stroke="var(--warm-white)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+
+                <span class="issue-wordmark"><span>Wilderness</span><span>Studio</span></span>
+            </a>
+            <nav class="issue-header-nav" aria-label="Issue navigation">
+                <a href="../index.html">Issue archive</a>
+                <a href="#toc">In this issue</a>
+            </nav>
+        </div>
+    </header>
+    <main id="main-content">
+        <section class="issue-hero" aria-labelledby="issue-title">
+            <div class="issue-shell issue-hero-layout">
+                <div>
+                    <p class="issue-kicker">A Wilderness Studio product · Issue 212</p>
+                    <h1 id="issue-title"><span>Wilderness</span><span>Signal</span></h1>
+                    <svg class="issue-stroke" viewBox="0 0 320 28" preserveAspectRatio="none" aria-hidden="true"><path d="M5 18 C74 5 148 24 226 12 C264 6 291 8 315 5"></path></svg>
+                </div>
+                <div class="issue-date-block">
+                    <span>Saturday</span>
+                    <time datetime="2026-12-05">December 05, 2026</time>
+                    <p>Daily Hacker News intelligence for AI-native builders.</p>
+                </div>
+            </div>
+        </section>
+<!-- ISSUE HEADER END -->
+
+    <!-- TABLE OF CONTENTS -->
+    <section class="toc" id="toc" aria-labelledby="toc-title">
+        <h2 class="toc-header" id="toc-title">In This Issue</h2>
+        <nav aria-label="Stories in this issue">
+        <a href="#story-1" class="toc-item">
+            <span class="toc-num">01</span>
+            <span class="toc-title">Did AI Rediscover a Cryptographic Attack Known to the NSA?</span>
+            <span class="toc-score">940 pts</span>
+        </a>
+        <a href="#story-2" class="toc-item">
+            <span class="toc-num">02</span>
+            <span class="toc-title">Intellectual Debt in the Era of Generative AI</span>
+            <span class="toc-score">618 pts</span>
+        </a>
+        <a href="#story-3" class="toc-item">
+            <span class="toc-num">03</span>
+            <span class="toc-title">Weavon: A High-Performance, Rust-Based Drop-In Replacement for Pandoc</span>
+            <span class="toc-score">331 pts</span>
+        </a>
+        <a href="#story-4" class="toc-item">
+            <span class="toc-num">04</span>
+            <span class="toc-title">NSA Urges Rapid Transition to Post-Quantum Cryptography Amid Security Disclosures</span>
+            <span class="toc-score">476 pts</span>
+        </a>
+        <a href="#story-5" class="toc-item">
+            <span class="toc-num">05</span>
+            <span class="toc-title">OpenAI Dots Spark Discussion on Autonomous AI Agents</span>
+            <span class="toc-score">696 pts</span>
+        </a>
+        <a href="#story-6" class="toc-item">
+            <span class="toc-num">06</span>
+            <span class="toc-title">U.S. Bank Forms Accidentally Transmit Sensitive Hashed Data to Social Media Trackers</span>
+            <span class="toc-score">691 pts</span>
+        </a>
+        <a href="#story-7" class="toc-item">
+            <span class="toc-num">07</span>
+            <span class="toc-title">Show HN: Post-Quantum Secure Bootloader for ESP32 and Pico 2 in Rust</span>
+            <span class="toc-score">8 pts</span>
+        </a>
+        <a href="#story-8" class="toc-item">
+            <span class="toc-num">08</span>
+            <span class="toc-title">Guide on Finding and Upgrading SSH and PGP Keys to Modern Curves</span>
+            <span class="toc-score">308 pts</span>
+        </a>
+        <a href="#story-9" class="toc-item">
+            <span class="toc-num">09</span>
+            <span class="toc-title">Running 1,000 Standalone SQLite Databases Inside SQL Server</span>
+            <span class="toc-score">6 pts</span>
+        </a>
+        <a href="#story-10" class="toc-item">
+            <span class="toc-num">10</span>
+            <span class="toc-title">CleanYourTV Project Targets Android and Google TV Bloatware</span>
+            <span class="toc-score">558 pts</span>
+        </a></nav>
+    </section>
+
+    <!-- STORIES -->
+
+    <section id="story-1" class="story" style="background:#FAF6F0;">
+        <div class="story-num">1</div>
+        <div class="story-content">
+            <div class="story-category">🔒 Security</div>
+
+            <h2 class="story-title"><a href="https://an.dywa.ng/ecc.html" target="_blank" rel="noopener">Did AI Rediscover a Cryptographic Attack Known to the NSA?</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">Did AI rediscover a cryptographic attack NSA had known since 2015? Did AI rediscover a cryptographic attack NSA had known since 2015? The NSA announced “recent discoveries that impact the security of some cryptographic systems currently in use” 1 , namely elliptic curve cryptography (ECC) 2 3 . This discovery is separate from the galactic quantum attack 4 on module lattice post-quantum cryptography (PQC) on Monday, and it does not affect RSA 5 . I suspect the Recent Discovery is not new, but a rediscovery.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">Recent announcements by the NSA regarding cryptographic vulnerabilities have sparked speculation about whether artificial intelligence independently rediscovered advanced attacks on elliptic curve cryptography. Commentators and experts debate whether the agency's historical standard shifts align with newly discovered mathematical shortcuts or routine security updates. While some suggest AI could accelerate mathematical discoveries, critics note that much of the current discourse relies heavily on speculation rather than verified leaks.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News commenters expressed widespread skepticism regarding the speculative nature of the post, noting that the claim about the NSA knowing about the attack since 2015 stems largely from social media conjecture. Discussions quickly turned to historical context, including the NSA's transition from Suite B to CNSA 1.0, the nuances of elliptic curve standards like SM2, and whether modern AI models are truly capable of autonomously deriving advanced mathematical breakthroughs without public literature.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>an.dywa.ng</span>
+        <span>·</span>
+        <span>940 pts</span>
+        <span>·</span>
+        <span>634 comments</span>
+        <span>·</span>
+        <span>by cbeuw</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://an.dywa.ng/ecc.html" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50762585" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-2" class="story" style="background:#F5F1EA;">
+        <div class="story-num">2</div>
+        <div class="story-content">
+            <div class="story-category">🤖 Artificial Intelligence</div>
+
+            <h2 class="story-title"><a href="https://www.noemamag.com/intellectual-debt-after-generative-ai/" target="_blank" rel="noopener">Intellectual Debt in the Era of Generative AI</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">Intellectual Debt After Generative AI Skip to the content</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">The rise of generative AI accelerates intellectual debt, lowering the barrier to producing solutions without requiring a deep understanding of underlying problems. As reliance on automated tools grows, professionals report feeling cognitive atrophy and a decline in personal taste and problem-solving engagement.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News commenters drew parallels between the loss of physical labor value and the emerging obsolescence of human cognitive effort. Discussions highlighted concerns about brain atrophy, the degradation of personal design taste, and whether future technical debt will be maintained by humans or autonomous AI agents.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>noemamag.com</span>
+        <span>·</span>
+        <span>618 pts</span>
+        <span>·</span>
+        <span>414 comments</span>
+        <span>·</span>
+        <span>by theanonymousone</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://www.noemamag.com/intellectual-debt-after-generative-ai/" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50757517" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-3" class="story" style="background:#FBF3F0;">
+        <div class="story-num">3</div>
+        <div class="story-content">
+            <div class="story-category">🛠️ Developer Tools</div>
+
+            <h2 class="story-title"><a href="https://github.com/weavon/weavon" target="_blank" rel="noopener">Weavon: A High-Performance, Rust-Based Drop-In Replacement for Pandoc</a></h2>
+            <div class="story-summary-source">Source: Hacker News post</div>
+        <p class="story-summary">Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust. Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single 9.3 MB stripped binary on macOS ARM64 with no runtime dependencies beyond libSystem. It supports all 52 Pandoc 3.13 input formats and 77 output formats, including Lua 5.4.8, LPeg, citeproc, and 194 syntax highlighting languages. Across 65,937 Pandoc 3.13 baseline tests, Weavon matches 65,891 units, or 99.93%, and the remaining 46 differ on purpose. On 1 MB benchmarks on Apple Silicon, it runs 15.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">Weavon offers a dramatic performance and footprint improvement over the Haskell-based Pandoc, functioning as a much smaller binary with no heavy TeX Live dependencies. However, its clean-room implementation has sparked community debate regarding software licenses, copyright ethics, and the viability of the GPL against complete rewrites.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News users expressed mixed reactions, praising the impressive performance gains and small binary size while raising ethical questions about bypassing the GPL license. Commenters also discussed the technical challenges of handling complex features like TeX embedding, compared it to alternatives like Typst, and even praised the author's personal website.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>github.com</span>
+        <span>·</span>
+        <span>331 pts</span>
+        <span>·</span>
+        <span>145 comments</span>
+        <span>·</span>
+        <span>by deyvium</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://github.com/weavon/weavon" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50762625" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-4" class="story" style="background:#F4F6F0;">
+        <div class="story-num">4</div>
+        <div class="story-content">
+            <div class="story-category">🔒 Cybersecurity</div>
+
+            <h2 class="story-title"><a href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html" target="_blank" rel="noopener">NSA Urges Rapid Transition to Post-Quantum Cryptography Amid Security Disclosures</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">NSA Urging Rapid Transition to Post-Quantum Cryptography - Schneier on Security NSA Urging Rapid Transition to Post-Quantum Cryptography The NSA just published a press release —”NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems”: Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">Recent announcements from the NSA and security experts highlight vulnerabilities in widely used cryptographic systems, prompting an urgent call for migration. The ambiguity surrounding these disclosures has fueled intense speculation within the tech community regarding the vulnerability of specific elliptic curves like P-256 and X25519.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News commenters are deeply divided and anxious over vague rumors and official guidance. While some speculate that breakthroughs in discrete logarithm algorithms may have compromised popular curves like P-256 and Curve25519, others urge caution against panic, noting that the NSA's exclusions largely reiterate existing CNSA guidelines.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>schneier.com</span>
+        <span>·</span>
+        <span>476 pts</span>
+        <span>·</span>
+        <span>209 comments</span>
+        <span>·</span>
+        <span>by arto</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50767100" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-5" class="story" style="background:#F8F4EC;">
+        <div class="story-num">5</div>
+        <div class="story-content">
+            <div class="story-category">🤖 Artificial Intelligence</div>
+
+            <h2 class="story-title"><a href="https://echo.ls/dots-cwc/" target="_blank" rel="noopener">OpenAI Dots Spark Discussion on Autonomous AI Agents</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">My OpenAI Dot made a discovery without me asking Back to home My OpenAI Dot made a discovery without me asking Since OpenAI unveiled dots in September 2026, I have been largely indifferent to the concept of an always-on agent. Dots were hyped as a “ new way to work with AI ” that “ should change the way you work ”, but I saw little reason to orchestrate my work through a lossy, AI middleman. Overall, I thought of my dot as little more than a gimmick; I asked it to monitor the internet for new updates to some problems I am interested in and mostly forgot about it.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">Always-on AI agents shift user interaction from direct prompt-response models to background monitoring and autonomous problem-solving. While this proactive capability can yield surprising utility, it also intensifies valid user concerns regarding extensive personal data access.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News commenters shared mixed reactions, ranging from deep skepticism of marketing hype and privacy concerns over granting agents access to personal data to genuine amazement at proactive agent interventions like catching tax errors and warning of train cancellations.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>echo.ls</span>
+        <span>·</span>
+        <span>696 pts</span>
+        <span>·</span>
+        <span>343 comments</span>
+        <span>·</span>
+        <span>by maplet</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://echo.ls/dots-cwc/" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50768834" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-6" class="story" style="background:#F0F2F5;">
+        <div class="story-num">6</div>
+        <div class="story-content">
+            <div class="story-category">🔒 Security</div>
+
+            <h2 class="story-title"><a href="https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/" target="_blank" rel="noopener">U.S. Bank Forms Accidentally Transmit Sensitive Hashed Data to Social Media Trackers</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">Bank Forms Sent Hashed Email Addresses, SSNs We Never Submitted Skip to content The forms we frequently fill out in our day-to-day lives, across nearly every industry, are collecting our data as we fill out the form. Sometimes, it can even be our most sensitive data, like our Social Security number. Over the past two months, we discovered 8 U.S. banks or credit unions capturing and sharing this data with platforms like X/Twitter or Reddit before submission of a bank account application.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">Researchers discovered that several U.S. banks were leaking sensitive user data, including hashed Social Security numbers, to platforms like X and Reddit prior to form submission. Commenters noted that while the data was hashed, the limited entropy of SSNs makes them trivial to reverse using precomputed tables, highlighting major flaws in third-party tracking implementations.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News commenters debated whether the data leakage was intentional or the result of incompetent implementation of marketing pixels. Many pointed out that generating rainbow tables for all possible SSNs takes only minutes on modern hardware, making the supposedly 'anonymous' hashes dangerous. Others recommended using ad-blockers like uBlock Origin and DNS blacklists to block third-party tracking scripts entirely.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>melurna.com</span>
+        <span>·</span>
+        <span>691 pts</span>
+        <span>·</span>
+        <span>281 comments</span>
+        <span>·</span>
+        <span>by DeepLogin</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50759957" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-7" class="story" style="background:#F7F3EB;">
+        <div class="story-num">7</div>
+        <div class="story-content">
+            <div class="story-category">🔒 Security</div>
+
+            <h2 class="story-title"><a href="https://github.com/microtun/microtun-boot" target="_blank" rel="noopener">Show HN: Post-Quantum Secure Bootloader for ESP32 and Pico 2 in Rust</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">GitHub - microtun/microtun-boot: A secure boot bootloader written in Rust, compatible with MCUboot. You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">This project introduces a Rust-written secure bootloader compatible with MCUboot, targeting microcontrollers like the ESP32 and Raspberry Pi Pico 2. Implementing post-quantum cryptography on resource-constrained microcontrollers represents an important step in future-proofing embedded systems against quantum threats. However, developers must carefully balance this security upgrade with potential impacts on boot times due to the large size of post-quantum signatures.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Commenters expressed interest in the project while raising a practical engineering concern regarding the performance cost of post-quantum signatures on constrained hardware like the Pico 2.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>github.com</span>
+        <span>·</span>
+        <span>8 pts</span>
+        <span>·</span>
+        <span>3 comments</span>
+        <span>·</span>
+        <span>by dpeckett</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://github.com/microtun/microtun-boot" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50772972" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-8" class="story" style="background:#F3F0F8;">
+        <div class="story-num">8</div>
+        <div class="story-content">
+            <div class="story-category">🔒 Security</div>
+
+            <h2 class="story-title"><a href="https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys" target="_blank" rel="noopener">Guide on Finding and Upgrading SSH and PGP Keys to Modern Curves</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519 — Seth Larson How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519 Probably the strongest evidence that there exists an expensive break
+of 256-bit elliptic curves arrived yesterday, Google announced that
+root and intermediate CA certificates (read: &quot;long-lived&quot;) that used
+the ECDSA P-256 curve would not be accepted after March 17, 2027. This is ~100 days (a very short timespan for anything that affects &quot;all CAs&quot;)
+and would affect ~25% of all web traffic , which is not something one would do for no reason. Speaking of long-lived keys, SSH and PGP keys are similar to root and intermediate CA
+certificates in that way.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">Recent industry shifts, such as Google's deprecation of ECDSA P-256 for long-lived certificates, highlight the urgency of upgrading cryptographic standards. Developers are prompted to audit and update their SSH and PGP keys to more robust options like Ed25519 and Curve25519.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News commenters debated the broader implications of these cryptographic changes, noting that while authentication keys face different risks than encryption traffic, the industry must prepare for post-quantum algorithms. Users also expressed frustration over outdated OpenSSH and OpenSSL packages in major operating systems, hardware key limitations relying on P-256, and the practical challenges of scanning and upgrading keys.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>sethmlarson.dev</span>
+        <span>·</span>
+        <span>308 pts</span>
+        <span>·</span>
+        <span>111 comments</span>
+        <span>·</span>
+        <span>by lumpa</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50767789" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-9" class="story" style="background:#F0F5F4;">
+        <div class="story-num">9</div>
+        <div class="story-content">
+            <div class="story-category">🗄️ Databases</div>
+
+            <h2 class="story-title"><a href="https://sqlartist.github.io/posts/running-1000-standalone-sqlite-databases-inside-sql-server/" target="_blank" rel="noopener">Running 1,000 Standalone SQLite Databases Inside SQL Server</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">Running 1,000 Standalone SQLite Databases Inside SQL Server · Trevor Dwyer When I walked into a UK government department a while back to work on their new enterprise data platform, I spent the first 15 minutes wondering if someone had muddled up the CVs. Everything on the wall was Linux, Kubernetes, Apache Spark, and Python, Christ they even had Apple laptops. None of that was my background. I have spent thirty years on Windows, deep in relational engines, execution plans, statistics, and what SQL Server is doing to the disks underneath.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">An enterprise data platform at a UK government department presented a unique architectural challenge by embedding numerous standalone SQLite databases inside a traditional SQL Server environment. This setup bridges distinct technology stacks, contrasting modern containerized tools like Kubernetes and Spark with deep relational engine expertise on Windows.</p>
+    </div>
+
+
+    <div class="story-meta">
+        <span>sqlartist.github.io</span>
+        <span>·</span>
+        <span>6 pts</span>
+        <span>·</span>
+        <span>0 comments</span>
+        <span>·</span>
+        <span>by sqlartist</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://sqlartist.github.io/posts/running-1000-standalone-sqlite-databases-inside-sql-server/" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50744286" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-10" class="story" style="background:#EDEBE5;">
+        <div class="story-num">10</div>
+        <div class="story-content">
+            <div class="story-category">📺 Open Source</div>
+
+            <h2 class="story-title"><a href="https://cleanyour.tv" target="_blank" rel="noopener">CleanYourTV Project Targets Android and Google TV Bloatware</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">CleanYourTV: remove ads and bloat from Android TV and Google TV Switches off ads and bloatware and puts a small, clean launcher on your TV. My parents' TV, the afternoon it started. 1 Set up my Android TV 2 My TV isn't Android 3 I want to build on it 4 I'm writing about it # 1 Trending repo of the week Trendshift · Oct 19–25</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">The CleanYourTV repository has gained significant traction by offering users a way to strip ads and bloatware from smart television interfaces. Commenters note that while third-party launchers and ADB commands have long solved this issue manually, AI assistants are increasingly being used to automate the configuration process.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News readers discussed using AI coding assistants via ADB to quickly navigate and clean up slow TV interfaces, though some warned that automated setups risk account bans from cloud providers. Others pointed out that alternative solutions like custom launchers, built-in 'Apps Only' modes, and WebOS equivalents have existed for years without needing AI.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>cleanyour.tv</span>
+        <span>·</span>
+        <span>558 pts</span>
+        <span>·</span>
+        <span>187 comments</span>
+        <span>·</span>
+        <span>by kls0e</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://cleanyour.tv" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50762368" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+
+    <!-- ISSUE FOOTER START -->
+    </main>
+    <nav class="edition-navigation issue-shell" aria-label="Previous and next issues">
+        <a class="issue-nav-link" href="2026-12-04.html">
+        <small>Previous issue</small>
+        <strong>← December 04, 2026</strong>
+    </a>
+        <span class="issue-nav-link is-disabled"><small>Next issue</small><strong>Latest published issue</strong></span>
+    </nav>
+    <footer class="issue-footer">
+        <div class="issue-shell issue-footer-inner">
+            <div>
+                <div class="issue-footer-brand">
+<svg aria-hidden="true" viewBox="0 0 64 42" fill="none">
+    <path d="M4 38 24 4l8 14 7-10 21 30H4Z" fill="currentColor"></path>
+    <path d="M28 38c5-9 11-14 18-19-4 1-8 0-11-3 2 7 0 14-7 22Z" fill="var(--warm-white)"></path>
+    <path d="m23 19 4-7 4 8m13 0 3-5 5 7" stroke="var(--warm-white)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+<span>Wilderness Studio</span></div>
+                <p>Wilderness Signal · Daily Hacker News intelligence for AI-native builders.</p>
+            </div>
+            <div class="issue-footer-signature">
+                <strong>Experience leads. AI amplifies.</strong>
+                <a href="https://wildernesstudio.com/" target="_blank" rel="noopener">wildernesstudio.com ↗</a>
+            </div>
+        </div>
+    </footer>
+<!-- ISSUE FOOTER END -->
+</body>
+</html>
