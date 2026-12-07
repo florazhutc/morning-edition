@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Wilderness Signal issue 214, December 07, 2026: Daily Hacker News intelligence for AI-native builders.">
+    <title>Wilderness Signal — December 07, 2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/issue.css">
+</head>
+<body>
+    <!-- ISSUE HEADER START -->
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="issue-site-header">
+        <div class="issue-shell issue-header-inner">
+            <a class="issue-brand" href="https://wildernesstudio.com/" target="_blank" rel="noopener" aria-label="Visit Wilderness Studio">
+
+<svg aria-hidden="true" viewBox="0 0 64 42" fill="none">
+    <path d="M4 38 24 4l8 14 7-10 21 30H4Z" fill="currentColor"></path>
+    <path d="M28 38c5-9 11-14 18-19-4 1-8 0-11-3 2 7 0 14-7 22Z" fill="var(--warm-white)"></path>
+    <path d="m23 19 4-7 4 8m13 0 3-5 5 7" stroke="var(--warm-white)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+
+                <span class="issue-wordmark"><span>Wilderness</span><span>Studio</span></span>
+            </a>
+            <nav class="issue-header-nav" aria-label="Issue navigation">
+                <a href="../index.html">Issue archive</a>
+                <a href="#toc">In this issue</a>
+            </nav>
+        </div>
+    </header>
+    <main id="main-content">
+        <section class="issue-hero" aria-labelledby="issue-title">
+            <div class="issue-shell issue-hero-layout">
+                <div>
+                    <p class="issue-kicker">A Wilderness Studio product · Issue 214</p>
+                    <h1 id="issue-title"><span>Wilderness</span><span>Signal</span></h1>
+                    <svg class="issue-stroke" viewBox="0 0 320 28" preserveAspectRatio="none" aria-hidden="true"><path d="M5 18 C74 5 148 24 226 12 C264 6 291 8 315 5"></path></svg>
+                </div>
+                <div class="issue-date-block">
+                    <span>Monday</span>
+                    <time datetime="2026-12-07">December 07, 2026</time>
+                    <p>Daily Hacker News intelligence for AI-native builders.</p>
+                </div>
+            </div>
+        </section>
+<!-- ISSUE HEADER END -->
+
+    <!-- TABLE OF CONTENTS -->
+    <section class="toc" id="toc" aria-labelledby="toc-title">
+        <h2 class="toc-header" id="toc-title">In This Issue</h2>
+        <nav aria-label="Stories in this issue">
+        <a href="#story-1" class="toc-item">
+            <span class="toc-num">01</span>
+            <span class="toc-title">Discussion on LLM-Generated UI Design Flaws and 'Smells'</span>
+            <span class="toc-score">1043 pts</span>
+        </a>
+        <a href="#story-2" class="toc-item">
+            <span class="toc-num">02</span>
+            <span class="toc-title">Evaluating Open-Source Models as Mathematical Research Assistants</span>
+            <span class="toc-score">958 pts</span>
+        </a>
+        <a href="#story-3" class="toc-item">
+            <span class="toc-num">03</span>
+            <span class="toc-title">Critical RCE Vulnerability Discovered in TeamViewer Clients</span>
+            <span class="toc-score">378 pts</span>
+        </a>
+        <a href="#story-4" class="toc-item">
+            <span class="toc-num">04</span>
+            <span class="toc-title">Claude Code Token Usage for Automated Feedback Drafts Sparks Debate ⚡</span>
+            <span class="toc-score">532 pts</span>
+        </a>
+        <a href="#story-5" class="toc-item">
+            <span class="toc-num">05</span>
+            <span class="toc-title">Android 17 Compiled to WebAssembly Runs in Browser Tabs</span>
+            <span class="toc-score">219 pts</span>
+        </a>
+        <a href="#story-6" class="toc-item">
+            <span class="toc-num">06</span>
+            <span class="toc-title">NSA Weighs Restrictions on AI-Powered Cryptography Research</span>
+            <span class="toc-score">436 pts</span>
+        </a>
+        <a href="#story-7" class="toc-item">
+            <span class="toc-num">07</span>
+            <span class="toc-title">Commerce Officials Contact FBI Over Lutnick's Interference in Nvidia Export Probes</span>
+            <span class="toc-score">711 pts</span>
+        </a>
+        <a href="#story-8" class="toc-item">
+            <span class="toc-num">08</span>
+            <span class="toc-title">The Bitter Lesson for Agent Memory</span>
+            <span class="toc-score">675 pts</span>
+        </a>
+        <a href="#story-9" class="toc-item">
+            <span class="toc-num">09</span>
+            <span class="toc-title">Pelican Ride: A 3D ASCII Pelican on a Bicycle Rendered in a Single PRE Tag</span>
+            <span class="toc-score">655 pts</span>
+        </a>
+        <a href="#story-10" class="toc-item">
+            <span class="toc-num">10</span>
+            <span class="toc-title">Solving a mysterious cryptogram found in a Zürich law firm's window</span>
+            <span class="toc-score">600 pts</span>
+        </a></nav>
+    </section>
+
+    <!-- STORIES -->
+
+    <section id="story-1" class="story" style="background:#FAF6F0;">
+        <div class="story-num">1</div>
+        <div class="story-content">
+            <div class="story-category">🤖 AI &amp; Development</div>
+
+            <h2 class="story-title"><a href="https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb" target="_blank" rel="noopener">Discussion on LLM-Generated UI Design Flaws and 'Smells'</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">AI-generated user interfaces often suffer from predictable design clichés and visual bloat that mirror generic web trends. Developers are increasingly utilizing prompt-based guidelines and reference gists to steer coding agents away from producing these substandard interfaces. However, readers noted that the original text-only format lacked necessary visual examples to fully illustrate the critique.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Commenters discussed how prompting coding agents for generic 'professional' designs yields average, middle-of-the-cluster results that require active refinement. The author clarified that the piece was meant as a quick reference gist for AI agents rather than a formal public article, leading to debate over the lack of images and the accessibility of its UI terminology.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>gist.github.com</span>
+        <span>·</span>
+        <span>1043 pts</span>
+        <span>·</span>
+        <span>341 comments</span>
+        <span>·</span>
+        <span>by supermatt</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50783703" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-2" class="story" style="background:#F5F1EA;">
+        <div class="story-num">2</div>
+        <div class="story-content">
+            <div class="story-category">🔬 AI &amp; Research</div>
+
+            <h2 class="story-title"><a href="https://hy.tencent.ai/research/hymath?langVersion=en" target="_blank" rel="noopener">Evaluating Open-Source Models as Mathematical Research Assistants</a></h2>
+            <div class="story-summary-source">Source: Hacker News / Algolia context</div>
+        <p class="story-summary">Community discussion highlights: &gt; The Chinese models (Hy4, Kimi K3.1 Pro, DeepSeek V4.1 Flash, Qwen4-Max, and GLM-5.4) were run under the Claude Code harness, while the GPT models were run under Codex. Each problem was run independently at least twice. Final proofs were graded by GPT-6 Astra (max) as the judge model, supplemented by human expert verification. It's a very weird flex to say you used your competitors' harness and competitor's model as the judge, and then also post results where your model is half the pass rate of</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">Recent evaluations demonstrate that open-source models can increasingly assist mathematicians by utilizing formal verification tools like Lean as trial-and-error feedback loops. However, critics note that performance heavily depends on compute budgets, token expenditure, and the actual difficulty or notability of the benchmarked problems.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News commenters debated the significance of Tencent's results, noting that while smaller or less prominent models solved dozens of open math problems, factors like trial-and-error execution via Lean, test difficulty, and comparison methodologies heavily influence these outcomes.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>hy.tencent.ai</span>
+        <span>·</span>
+        <span>958 pts</span>
+        <span>·</span>
+        <span>336 comments</span>
+        <span>·</span>
+        <span>by iamjs</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://hy.tencent.ai/research/hymath?langVersion=en" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50784883" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-3" class="story" style="background:#FBF3F0;">
+        <div class="story-num">3</div>
+        <div class="story-content">
+            <div class="story-category">🛡️ Security</div>
+
+            <h2 class="story-title"><a href="https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/" target="_blank" rel="noopener">Critical RCE Vulnerability Discovered in TeamViewer Clients</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">Critical Vulnerability Chain in TeamViewer Clients A vulnerability chain in TeamViewer clients could allow an attacker to execute code over a network. There is no indication that it has been exploited. Fixed versions are available for all supported platforms. We strongly urge all users to update immediately.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">TeamViewer has released patches for a critical vulnerability chain that could enable remote code execution across client platforms. While there is no evidence of active exploitation, the severity of the flaw has prompted urgent calls for users to update immediately alongside temporary server-side mitigations.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News commenters expressed long-standing security concerns regarding TeamViewer, with several noting they had abandoned the software years ago due to past issues. Discussions also highlighted a desire for client-only installation modes to minimize attack surfaces, and skepticism regarding the effectiveness of withholding technical details given the ease of binary diffing patched updates.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>teamviewer.com</span>
+        <span>·</span>
+        <span>378 pts</span>
+        <span>·</span>
+        <span>102 comments</span>
+        <span>·</span>
+        <span>by gaybees</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50793983" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-4" class="story" style="background:#F4F6F0;">
+        <div class="story-num">4</div>
+        <div class="story-content">
+            <div class="story-category">🤖 Artificial Intelligence</div>
+            <div class="flag">⚡ Highly Relevant</div>
+            <h2 class="story-title"><a href="https://twitter.com/game00dev/status/2129709935953076495" target="_blank" rel="noopener">Claude Code Token Usage for Automated Feedback Drafts Sparks Debate</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">game00dev on X: &quot;by default, #Claude Code, now, get this, burns your OWN tokens preparing feedback drafts to Anthropic (completely unprompted). game00dev on X: &quot;by default, #Claude Code, now, get this, burns your OWN tokens preparing feedback drafts to Anthropic (completely unprompted). by default, #Claude Code, now, get this, burns your OWN tokens preparing feedback drafts to Anthropic (completely unprompted). Well if something is cheap and costs the company more.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">Anthropic's Claude Code tool automatically consumes user tokens to draft bug reports when commands fail or errors occur, drawing mixed reactions from developers. While some users criticize the practice as an unprompted use of personal resources for company benefit, others dismiss the token cost as negligible compared to overall usage.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News commenters are divided over the behavior. Some view it as an egregious move by Anthropic to siphon user tokens for automated feedback, while others argue that the token amount is minuscule, logical for generating helpful bug reports, and consistent with existing documentation.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>twitter.com</span>
+        <span>·</span>
+        <span>532 pts</span>
+        <span>·</span>
+        <span>156 comments</span>
+        <span>·</span>
+        <span>by bennydog224</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://twitter.com/game00dev/status/2129709935953076495" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50788769" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-5" class="story" style="background:#F8F4EC;">
+        <div class="story-num">5</div>
+        <div class="story-content">
+            <div class="story-category">🌐 Web Development</div>
+
+            <h2 class="story-title"><a href="https://wasmdroid.dev/" target="_blank" rel="noopener">Android 17 Compiled to WebAssembly Runs in Browser Tabs</a></h2>
+            <div class="story-summary-source">Source: Hacker News / Algolia context</div>
+        <p class="story-summary">Community discussion highlights: Pretty cool. Hopefully this means that eventually I can run PipePipe in a browser tab and finally have a proper Youtube client... Pipepipe actually installs and runs, but as the info says, this does not have net access.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">Compiling an entire mobile operating system to WebAssembly showcases the incredible versatility and performance potential of modern browser-based runtimes. However, heavy resource demands, strict usage limits, and lack of network access currently relegate these ambitious projects to experimental novelties rather than practical daily tools.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News readers expressed fascination with the technical feat, comparing it to historical emulation and cross-compilation efforts like early iOS Flash webpages. At the same time, users reported practical hurdles, including large download sizes, daily bandwidth limits, strict browser shield conflicts, and a lack of network connectivity.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>wasmdroid.dev</span>
+        <span>·</span>
+        <span>219 pts</span>
+        <span>·</span>
+        <span>41 comments</span>
+        <span>·</span>
+        <span>by lucamark</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://wasmdroid.dev/" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50792971" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-6" class="story" style="background:#F0F2F5;">
+        <div class="story-num">6</div>
+        <div class="story-content">
+            <div class="story-category">🛡️ Security</div>
+
+            <h2 class="story-title"><a href="https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/" target="_blank" rel="noopener">NSA Weighs Restrictions on AI-Powered Cryptography Research</a></h2>
+            <div class="story-summary-source">Source: Hacker News / Algolia context</div>
+        <p class="story-summary">Community discussion highlights: If implemented, this would be incredibly stupid and a self-own (so, par for the course under the current US administration). China is &lt;6 months behind the frontier. If we block US-based labs and researchers from doing this work, we're only going to harm our national security interests and leave our people, companies, and critical infrastructure exposed to vulnerabilities that others will be aggressively identifying, exploiting, and fixing. Didn't we learn this lesson with encryption export contr</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">The NSA's consideration of restrictions on AI-driven cryptography mirrors historical export controls on encryption, raising concerns that it could inadvertently harm domestic security. Critics argue that limiting U.S. researchers would simply cede technological advantage to global competitors like China. Furthermore, commentators speculate that these measures might stem from fears of undiscovered classical cryptanalytical weaknesses or the rapid advancement of automated problem-solving models.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News commenters overwhelmingly criticized the proposed restrictions, drawing parallels to failed 1990s encryption export controls and warning that such rules would cripple domestic defense against foreign threats. Participants debated whether the policy indicates the NSA is aware of major vulnerabilities in popular cryptographic schemes or if it reflects an overreach into commercial AI research. Some users also expressed concern over potential government nationalization of frontier labs and the emergence of strict regulatory oversight reminiscent of science-fiction tropes.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>reuters.com</span>
+        <span>·</span>
+        <span>436 pts</span>
+        <span>·</span>
+        <span>446 comments</span>
+        <span>·</span>
+        <span>by m-hodges</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50787397" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-7" class="story" style="background:#F7F3EB;">
+        <div class="story-num">7</div>
+        <div class="story-content">
+            <div class="story-category">⚖️ Policy &amp; Regulation</div>
+
+            <h2 class="story-title"><a href="https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi" target="_blank" rel="noopener">Commerce Officials Contact FBI Over Lutnick's Interference in Nvidia Export Probes</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI | The New Republic Secretary of Commerce Howard Lutnick stonewalled his own department’s investigators enough that they contacted the FBI. CBS News reports that Lutnick and other senior commerce officials last year repeatedly interfered in the department’s internal investigations into exports of Nvidia chips to China, with one former official telling the news outlet that “cases died inside Commerce.” “We were not empowered to pursue the enforcement of the law to its fullest extent,” the official said. In response, CBS’s sources said the investigators took the unusual step of sending their work to the FBI, with some leads even resulting in cases where Nvidia chips worth billions of dollars were allegedly being smuggled overseas.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">Commerce Department investigators reportedly escalated their concerns to the FBI after facing repeated interference from Secretary Howard Lutnick regarding export probes into Nvidia chips. The situation highlights deep tensions between federal enforcement mandates and political administration oversight concerning critical semiconductor technologies.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News commenters expressed widespread concern over potential high-level corruption and conflicts of interest, noting Lutnick's past financial ties and corporate background. Users debated whether such interventions reflect systemic government compromise or broader strategic failures in managing sensitive tech exports.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>newrepublic.com</span>
+        <span>·</span>
+        <span>711 pts</span>
+        <span>·</span>
+        <span>384 comments</span>
+        <span>·</span>
+        <span>by cdrnsf</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50787332" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-8" class="story" style="background:#F3F0F8;">
+        <div class="story-num">8</div>
+        <div class="story-content">
+            <div class="story-category">🤖 Artificial Intelligence</div>
+
+            <h2 class="story-title"><a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory" target="_blank" rel="noopener">The Bitter Lesson for Agent Memory</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">The bitter lesson for agent memory - Hatchery Time is a river which sweeps me along, but I am the river. Jorge Luis Borges, A New Refutation of Time In Christopher Nolan's Memento , Leonard Shelby is set upon a seemingly impossible task. To find the man who killed his wife, despite the anterograde amnesia caused by a blow to his head.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">Current agent memory implementations often degrade performance by introducing outdated or overly generalized context that misleads the model. Rather than relying on complex, naive memory pipelines, developers are finding that maintaining a clean context and avoiding premature information compression yields better results.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News commenters strongly resonated with the essay, with many noting that adding memory or large contexts often harms agent performance on software engineering tasks. Several users actively disable memory features and prefer fresh sessions or strategic compaction to keep models focused.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>hatchery.build</span>
+        <span>·</span>
+        <span>675 pts</span>
+        <span>·</span>
+        <span>199 comments</span>
+        <span>·</span>
+        <span>by tosh</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50779419" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-9" class="story" style="background:#F0F5F4;">
+        <div class="story-num">9</div>
+        <div class="story-content">
+            <div class="story-category">💻 Development</div>
+
+            <h2 class="story-title"><a href="https://chetaslua.github.io/pelican-ride/" target="_blank" rel="noopener">Pelican Ride: A 3D ASCII Pelican on a Bicycle Rendered in a Single PRE Tag</a></h2>
+            <div class="story-summary-source">Source: Hacker News / Algolia context</div>
+        <p class="story-summary">Community discussion highlights: viewed source expecting a canvas fallback or a huge JS bundle, nope, it's one 48KB HTML file raymarching SDFs straight into a single &lt;pre&gt; tag. depth-testing the projected spokes and chain in ASCII is wild.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">This project showcases remarkable technical ingenuity by utilizing raymarching signed distance fields (SDFs) directly inside a single HTML pre tag without heavy external dependencies. The implementation even handles complex depth-testing for projected bicycle spokes and chains within a purely text-based environment.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News users expressed amazement at the lightweight, standalone nature of the 48KB file, with some discovering interactive controls and zooming features that reveal hidden details. Others nostalgia-tripped about classic ASCII tools like aalib, while a community member even ported the renderer to Node.js to run in the terminal.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>chetaslua.github.io</span>
+        <span>·</span>
+        <span>655 pts</span>
+        <span>·</span>
+        <span>143 comments</span>
+        <span>·</span>
+        <span>by FiderHi</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://chetaslua.github.io/pelican-ride/" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50790743" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-10" class="story" style="background:#EDEBE5;">
+        <div class="story-num">10</div>
+        <div class="story-content">
+            <div class="story-category">🧩 Cryptography</div>
+
+            <h2 class="story-title"><a href="https://www.dogatekin.com/blog/zurich-cryptogram/" target="_blank" rel="noopener">Solving a mysterious cryptogram found in a Zürich law firm's window</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">Cracking the cryptogram in a Zürich law firm's window If you ever find yourself at the Höschgasse tram stop in Zürich ( Google Street View link (opens in a new tab) ), you might notice some strange symbols inside the office building next to you. The strange symbols in question, courtesy of Google Street View. If you spend some time looking at these symbols, like I did, you might notice: the symbols are grouped into chunks like words,</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">Puzzles and substitution ciphers continue to captivate the tech community, offering a nostalgic diversion from modern automated tools like ChatGPT. While frequency analysis and simple ciphers are historically straightforward to crack, they still inspire engaging collaborative problem-solving online.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News readers shared personal anecdotes about noticing the Zürich window, discussed the mechanics of substitution ciphers, and recommended classic literature like Edgar Allan Poe's 'The Gold Bug'. Some commenters expressed bittersweet nostalgia for traditional technical puzzles, noting how easily modern AI can now solve them.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>dogatekin.com</span>
+        <span>·</span>
+        <span>600 pts</span>
+        <span>·</span>
+        <span>99 comments</span>
+        <span>·</span>
+        <span>by thetrustworthy</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://www.dogatekin.com/blog/zurich-cryptogram/" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50785014" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+
+    <!-- ISSUE FOOTER START -->
+    </main>
+    <nav class="edition-navigation issue-shell" aria-label="Previous and next issues">
+        <a class="issue-nav-link" href="2026-12-06.html">
+        <small>Previous issue</small>
+        <strong>← December 06, 2026</strong>
+    </a>
+        <span class="issue-nav-link is-disabled"><small>Next issue</small><strong>Latest published issue</strong></span>
+    </nav>
+    <footer class="issue-footer">
+        <div class="issue-shell issue-footer-inner">
+            <div>
+                <div class="issue-footer-brand">
+<svg aria-hidden="true" viewBox="0 0 64 42" fill="none">
+    <path d="M4 38 24 4l8 14 7-10 21 30H4Z" fill="currentColor"></path>
+    <path d="M28 38c5-9 11-14 18-19-4 1-8 0-11-3 2 7 0 14-7 22Z" fill="var(--warm-white)"></path>
+    <path d="m23 19 4-7 4 8m13 0 3-5 5 7" stroke="var(--warm-white)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+<span>Wilderness Studio</span></div>
+                <p>Wilderness Signal · Daily Hacker News intelligence for AI-native builders.</p>
+            </div>
+            <div class="issue-footer-signature">
+                <strong>Experience leads. AI amplifies.</strong>
+                <a href="https://wildernesstudio.com/" target="_blank" rel="noopener">wildernesstudio.com ↗</a>
+            </div>
+        </div>
+    </footer>
+<!-- ISSUE FOOTER END -->
+</body>
+</html>
