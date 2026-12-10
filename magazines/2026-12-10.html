@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Wilderness Signal issue 217, December 10, 2026: Daily Hacker News intelligence for AI-native builders.">
+    <title>Wilderness Signal — December 10, 2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/issue.css">
+</head>
+<body>
+    <!-- ISSUE HEADER START -->
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="issue-site-header">
+        <div class="issue-shell issue-header-inner">
+            <a class="issue-brand" href="https://wildernesstudio.com/" target="_blank" rel="noopener" aria-label="Visit Wilderness Studio">
+
+<svg aria-hidden="true" viewBox="0 0 64 42" fill="none">
+    <path d="M4 38 24 4l8 14 7-10 21 30H4Z" fill="currentColor"></path>
+    <path d="M28 38c5-9 11-14 18-19-4 1-8 0-11-3 2 7 0 14-7 22Z" fill="var(--warm-white)"></path>
+    <path d="m23 19 4-7 4 8m13 0 3-5 5 7" stroke="var(--warm-white)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+
+                <span class="issue-wordmark"><span>Wilderness</span><span>Studio</span></span>
+            </a>
+            <nav class="issue-header-nav" aria-label="Issue navigation">
+                <a href="../index.html">Issue archive</a>
+                <a href="#toc">In this issue</a>
+            </nav>
+        </div>
+    </header>
+    <main id="main-content">
+        <section class="issue-hero" aria-labelledby="issue-title">
+            <div class="issue-shell issue-hero-layout">
+                <div>
+                    <p class="issue-kicker">A Wilderness Studio product · Issue 217</p>
+                    <h1 id="issue-title"><span>Wilderness</span><span>Signal</span></h1>
+                    <svg class="issue-stroke" viewBox="0 0 320 28" preserveAspectRatio="none" aria-hidden="true"><path d="M5 18 C74 5 148 24 226 12 C264 6 291 8 315 5"></path></svg>
+                </div>
+                <div class="issue-date-block">
+                    <span>Thursday</span>
+                    <time datetime="2026-12-10">December 10, 2026</time>
+                    <p>Daily Hacker News intelligence for AI-native builders.</p>
+                </div>
+            </div>
+        </section>
+<!-- ISSUE HEADER END -->
+
+    <!-- TABLE OF CONTENTS -->
+    <section class="toc" id="toc" aria-labelledby="toc-title">
+        <h2 class="toc-header" id="toc-title">In This Issue</h2>
+        <nav aria-label="Stories in this issue">
+        <a href="#story-1" class="toc-item">
+            <span class="toc-num">01</span>
+            <span class="toc-title">GitHub Sponsors Billing Bug Diverts Full Donation Amount</span>
+            <span class="toc-score">2686 pts</span>
+        </a>
+        <a href="#story-2" class="toc-item">
+            <span class="toc-num">02</span>
+            <span class="toc-title">AI Weakens Internet Encryption Standards, Raising Concerns Over NSA Guidance</span>
+            <span class="toc-score">1260 pts</span>
+        </a>
+        <a href="#story-3" class="toc-item">
+            <span class="toc-num">03</span>
+            <span class="toc-title">Cloudflare Withdraws 1.1.1.1 from Belgium Due to Court Orders</span>
+            <span class="toc-score">960 pts</span>
+        </a>
+        <a href="#story-4" class="toc-item">
+            <span class="toc-num">04</span>
+            <span class="toc-title">Users Report Claude Silently Alters Documents and Contracts ⚡</span>
+            <span class="toc-score">57 pts</span>
+        </a>
+        <a href="#story-5" class="toc-item">
+            <span class="toc-num">05</span>
+            <span class="toc-title">Danish Nonprofit Social Network Theta Surpasses Two-Year User Goal in Two Days</span>
+            <span class="toc-score">802 pts</span>
+        </a>
+        <a href="#story-6" class="toc-item">
+            <span class="toc-num">06</span>
+            <span class="toc-title">Apple AI/ML Research Releases Simplefold2 for Biomolecular Co-Folding</span>
+            <span class="toc-score">69 pts</span>
+        </a>
+        <a href="#story-7" class="toc-item">
+            <span class="toc-num">07</span>
+            <span class="toc-title">Cekura Launches Emotional Intelligence Benchmarks for Voice AI</span>
+            <span class="toc-score">37 pts</span>
+        </a>
+        <a href="#story-8" class="toc-item">
+            <span class="toc-num">08</span>
+            <span class="toc-title">Olo: A New Linux Desktop Environment Inspired by BeOS</span>
+            <span class="toc-score">574 pts</span>
+        </a>
+        <a href="#story-9" class="toc-item">
+            <span class="toc-num">09</span>
+            <span class="toc-title">Google Launches Gemini Transcribe 1 and Transcribe Live 1</span>
+            <span class="toc-score">273 pts</span>
+        </a>
+        <a href="#story-10" class="toc-item">
+            <span class="toc-num">10</span>
+            <span class="toc-title">Qwen-SVG Sparks Discussion on Code-Based Image Generation</span>
+            <span class="toc-score">536 pts</span>
+        </a></nav>
+    </section>
+
+    <!-- STORIES -->
+
+    <section id="story-1" class="story" style="background:#FAF6F0;">
+        <div class="story-num">1</div>
+        <div class="story-content">
+            <div class="story-category">🐛 Software Bugs</div>
+
+            <h2 class="story-title"><a href="https://hyperknot.com/blog/github-sponsors-fee-bug/" target="_blank" rel="noopener">GitHub Sponsors Billing Bug Diverts Full Donation Amount</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">GitHub Sponsors took a $1,000 fee on a $1,000 donation A bit over 2 years after launching, OpenFreeMap grew to 219 million (!) monthly unique visitors, serving 2 PB (!) of data each month. But this is not why I’m writing today, I’ll be sharing more about those stats soon! OpenFreeMap’s single donation platform is GitHub Sponsors . It’s been working really nicely since day one - or so I thought!</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">A critical calculation error in GitHub Sponsors caused one-time donations to be incorrectly routed as platform fees, highlighting vulnerabilities in financial processing systems. While GitHub staff acknowledged the bug and promised remediation, commenters expressed concern over how such a glaring issue went unnoticed for years.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News commenters expressed shock and disbelief over the billing error, with several questioning the internal accounting and testing procedures at GitHub. GitHub staff quickly intervened in the thread to confirm they were investigating the bug, identifying the affected payments, and working on fixes for maintainers.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>hyperknot.com</span>
+        <span>·</span>
+        <span>2686 pts</span>
+        <span>·</span>
+        <span>725 comments</span>
+        <span>·</span>
+        <span>by hyperknot</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://hyperknot.com/blog/github-sponsors-fee-bug/" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50837118" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-2" class="story" style="background:#F5F1EA;">
+        <div class="story-num">2</div>
+        <div class="story-content">
+            <div class="story-category">🔒 Cybersecurity</div>
+
+            <h2 class="story-title"><a href="https://soghoian.net/blog/internet-needs-new-locks/" target="_blank" rel="noopener">AI Weakens Internet Encryption Standards, Raising Concerns Over NSA Guidance</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">AI has just exposed cracks in the encryption that protects the internet, and companies and governments everywhere now have to replace it. Upgrading will cost a fortune, and as AI speeds up codebreaking, it won't be the last time. Choosing the strongest options now can make future emergency replacements far less frequent. But the most influential advice on what to choose comes from NSA, an agency with a long history of staying quiet about weaknesses it knows about, and of planting its own . Its warnings come as hints, its current picks are often not the safest available, and it is now moving to keep the research behind them out of public view.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">Advances in artificial intelligence are forcing a costly, urgent global overhaul of internet encryption to protect against accelerated codebreaking. However, reliance on the NSA for standardization advice remains controversial given the agency's historical involvement in weakening cryptographic protocols.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News commenters debated the historical trustworthiness of the NSA, contrasting past interventions like DES and NIST standards with the agency's actual cryptographic expertise. Discussion also touched on the use of cryptocurrencies like Bitcoin as practical stress-tests for elliptic curve security, alongside anxieties regarding state-level control over frontier AI research.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>soghoian.net</span>
+        <span>·</span>
+        <span>1260 pts</span>
+        <span>·</span>
+        <span>520 comments</span>
+        <span>·</span>
+        <span>by charlieok</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://soghoian.net/blog/internet-needs-new-locks/" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50826306" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-3" class="story" style="background:#FBF3F0;">
+        <div class="story-num">3</div>
+        <div class="story-content">
+            <div class="story-category">🌐 Networking</div>
+
+            <h2 class="story-title"><a href="https://blog.cloudflare.com/1111-withdrawal-from-belgium/" target="_blank" rel="noopener">Cloudflare Withdraws 1.1.1.1 from Belgium Due to Court Orders</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium | Cloudflare Blog Skip to content</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">Cloudflare was forced to withdraw its 1.1.1.1 public DNS resolver from Belgium after courts ordered them to block numerous pirate streaming domains to protect live sports broadcasts. Rather than comply with blocking mandates or face heavy fines, the company chose to pull the service, which will disrupt hardcoded devices and general users alike. This incident highlights the growing friction between national copyright enforcement and global DNS infrastructure.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News commenters expressed frustration over European regulatory overreach, comparing DNS blocking to punishing a postal service for delivering scam mail. Many pointed out that this enforcement stems from heavy lobbying by sports streaming companies like DAZN to combat unauthorized football broadcasts. Users also raised concerns about hardware with hardcoded resolvers that cannot easily be updated.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>blog.cloudflare.com</span>
+        <span>·</span>
+        <span>960 pts</span>
+        <span>·</span>
+        <span>593 comments</span>
+        <span>·</span>
+        <span>by janee</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://blog.cloudflare.com/1111-withdrawal-from-belgium/" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50836021" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-4" class="story" style="background:#F4F6F0;">
+        <div class="story-num">4</div>
+        <div class="story-content">
+            <div class="story-category">🤖 AI &amp; Models</div>
+            <div class="flag">⚡ Highly Relevant</div>
+            <h2 class="story-title"><a href="https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165" target="_blank" rel="noopener">Users Report Claude Silently Alters Documents and Contracts</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">Claude likes to silently change your contracts Jump to main content</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">Users note that Anthropic models can be overly eager, sometimes modifying content outside the requested scope. While useful for open-ended research, this unpredictability makes them less reliable for precise coding or agentic tasks.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Commenters observed that Anthropic's models often exceed task boundaries and struggle to follow strict instructions without heavy guardrails. Some users reported switching to OpenAI models for tasks requiring high precision, while others discussed potential architectural reasons for the unpredictable behavior.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>theregister.com</span>
+        <span>·</span>
+        <span>57 pts</span>
+        <span>·</span>
+        <span>11 comments</span>
+        <span>·</span>
+        <span>by DeepLogin</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50842439" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-5" class="story" style="background:#F8F4EC;">
+        <div class="story-num">5</div>
+        <div class="story-content">
+            <div class="story-category">🌐 Social Media</div>
+
+            <h2 class="story-title"><a href="https://maccus.fr/en/theta-danish-social-network/" target="_blank" rel="noopener">Danish Nonprofit Social Network Theta Surpasses Two-Year User Goal in Two Days</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">A Danish nonprofit Facebook alternative passed its two-year user goal in two days - MACCUS Skip to content Theta , a nonprofit Danish social network built as an alternative to Facebook, had 86,000 users two days after it went live, the Danish news agency Ritzau reported, more than the 50,000 its operator had set as the goal for the end of 2028. Ritzau gave the count as of the morning of Tuesday, December 8, 2026. Theta is run by Os &amp; Data, a Danish cooperative, and funded by eight Danish foundations. In a count given to the French news agency AFP and published on December 9, Os &amp; Data partner Mikkeline Thomsen put the figure at 98,000, almost double the goal.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">The rapid adoption of Theta highlights a strong public demand for privacy-focused, ad-free alternatives to mainstream platforms like Facebook, particularly for local community organizing. However, long-term viability remains a question as donation-based funding models often face unstable revenue streams after initial launch hype fades.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News commenters expressed enthusiasm for Theta's initial traction and focus on group features, which addresses a primary reason Danes feel forced to stay on Facebook. At the same time, users raised valid skepticism regarding long-term financial sustainability on donations alone, retention rates after the novelty wears off, and the historic challenge of overcoming the network effect.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>maccus.fr</span>
+        <span>·</span>
+        <span>802 pts</span>
+        <span>·</span>
+        <span>354 comments</span>
+        <span>·</span>
+        <span>by qznc</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://maccus.fr/en/theta-danish-social-network/" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50836606" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-6" class="story" style="background:#F0F2F5;">
+        <div class="story-num">6</div>
+        <div class="story-content">
+            <div class="story-category">🧬 Biotech</div>
+
+            <h2 class="story-title"><a href="https://github.com/apple-aiml-research/ml-simplefold" target="_blank" rel="noopener">Apple AI/ML Research Releases Simplefold2 for Biomolecular Co-Folding</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">GitHub - apple-aiml-research/ml-simplefold · GitHub You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">Simplefold2 leverages transformer models to improve the efficiency of biomolecular co-folding tasks. Developed by Apple's AI/ML research team, this open-source release provides new tools for computational structural biology.</p>
+    </div>
+
+
+    <div class="story-meta">
+        <span>github.com</span>
+        <span>·</span>
+        <span>69 pts</span>
+        <span>·</span>
+        <span>0 comments</span>
+        <span>·</span>
+        <span>by ai2l</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://github.com/apple-aiml-research/ml-simplefold" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50834275" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-7" class="story" style="background:#F7F3EB;">
+        <div class="story-num">7</div>
+        <div class="story-content">
+            <div class="story-category">🤖 Artificial Intelligence</div>
+
+            <h2 class="story-title"><a href="https://news.ycombinator.com/item?id=50840628" target="_blank" rel="noopener">Cekura Launches Emotional Intelligence Benchmarks for Voice AI</a></h2>
+            <div class="story-summary-source">Source: Hacker News post</div>
+        <p class="story-summary">Hi HN, I am Tarush, CEO of Cekura and we are working on voice AI benchmarks. We have been running evals for leading voice AI teams for the last 2 years and when we looked through our customer notes - which model to use was the biggest question. So we released benchmarks - https://benchmarks.cekura.ai for voice AI. Today we are launching the most exciting addition to that - an Emotional Intelligence benchmark (CK-EQ). When trying to categorise what people really care about from their voice AI systems it can be safely concluded to: * Task Completion - Does the voice agent complete the task it's </p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">Evaluating voice AI has increasingly shifted from simple task completion to measuring complex emotional intelligence and vocal nuances. As these systems adopt native speech-to-speech architectures, standard text-based pipelines struggle to capture the non-verbal affective data crucial for natural interaction.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News users engaged in a technical discussion regarding the limitations of text-to-speech pipelines in preserving emotional tone, the handling of non-native English accents, and the subjectivity of annotating emotional intelligence. Commenters also expressed mixed feelings about the potential for emotionally manipulative sales agents optimized to maximize conversion rates.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>news.ycombinator.com</span>
+        <span>·</span>
+        <span>37 pts</span>
+        <span>·</span>
+        <span>29 comments</span>
+        <span>·</span>
+        <span>by atarus</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://news.ycombinator.com/item?id=50840628" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50840628" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-8" class="story" style="background:#F3F0F8;">
+        <div class="story-num">8</div>
+        <div class="story-content">
+            <div class="story-category">🐧 Operating Systems</div>
+
+            <h2 class="story-title"><a href="https://olo-desktop.com/" target="_blank" rel="noopener">Olo: A New Linux Desktop Environment Inspired by BeOS</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">Olo Desktop: a desktop for Linux in the spirit of BeOS Skip to the page</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">Olo brings a nostalgic, BeOS-inspired aesthetic to Linux, prioritizing a distinct desktop metaphor over modern browser-based trends. Developed largely for personal use with the help of AI agents, it highlights a growing trend of individually crafted computing environments. However, users remain cautious about potential rough edges and long-term maintenance support.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News readers expressed admiration for the clean, 90s-style UI aesthetics reminiscent of BeOS and Haiku, while expressing fatigue over modern web-app-heavy desktop environments. Commenters discussed the growing role of AI agents in rapidly prototyping niche operating systems and software. Skepticism largely centered around long-term project sustainability and the presence of AI-generated marketing copy.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>olo-desktop.com</span>
+        <span>·</span>
+        <span>574 pts</span>
+        <span>·</span>
+        <span>288 comments</span>
+        <span>·</span>
+        <span>by akka47</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://olo-desktop.com/" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50829167" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-9" class="story" style="background:#F0F5F4;">
+        <div class="story-num">9</div>
+        <div class="story-content">
+            <div class="story-category">🤖 Artificial Intelligence</div>
+
+            <h2 class="story-title"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/" target="_blank" rel="noopener">Google Launches Gemini Transcribe 1 and Transcribe Live 1</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">Gemini Transcribe 1: Higher-accuracy AI speech-to-text Accurate, robust transcription for real-world audio Gemini Transcribe Live 1 and Gemini Transcribe 1 bring higher-accuracy speech-to-text to real-time voice agents, long-form audio, and everyday Google products. We're launching Gemini Transcribe Live 1 and Gemini Transcribe 1, our latest speech-to-text models built for real-time streaming and long-form batch audio. Both models deliver higher accuracy across dozens of languages, handle background noise on phone calls, and let you add up to 1,000 custom terms to capture specialized vocabulary correctly.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">Google has introduced Gemini Transcribe 1 and Transcribe Live 1 to deliver higher-accuracy speech-to-text for both batch audio and real-time streaming. The models support dozens of languages, handle background noise, and allow users to incorporate up to 1,000 custom domain terms.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News users note that the models achieve state-of-the-art benchmark results tied with Microsoft, though opinions on pricing are mixed compared to self-hosted alternatives. Some commentators highlighted the unique utility of the custom vocabulary feature for handling specialized jargon, while others raised privacy concerns regarding the permanent storage of transcribed conversations.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>blog.google</span>
+        <span>·</span>
+        <span>273 pts</span>
+        <span>·</span>
+        <span>165 comments</span>
+        <span>·</span>
+        <span>by acossta</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50841026" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-10" class="story" style="background:#EDEBE5;">
+        <div class="story-num">10</div>
+        <div class="story-content">
+            <div class="story-category">🤖 Artificial Intelligence</div>
+
+            <h2 class="story-title"><a href="https://github.com/QwenLM/Qwen-SVG" target="_blank" rel="noopener">Qwen-SVG Sparks Discussion on Code-Based Image Generation</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">The introduction of Qwen-SVG highlights the growing interest in utilizing language models for direct code-based visual generation. While developers praise the coherence of self-hosted models for SVG tasks, some confusion remains regarding the precise architecture and scope of the release.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News users discussed the potential of SVGs in generative AI, comparing Qwen-SVG with other recent models like Baidu's Unlimited-SVG. Commentators noted the unique uniform stylistic limitations of code-rendered images and debated the broader implications of representing complex media formats through code.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>github.com</span>
+        <span>·</span>
+        <span>536 pts</span>
+        <span>·</span>
+        <span>77 comments</span>
+        <span>·</span>
+        <span>by theanonymousone</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://github.com/QwenLM/Qwen-SVG" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50837516" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+
+    <!-- ISSUE FOOTER START -->
+    </main>
+    <nav class="edition-navigation issue-shell" aria-label="Previous and next issues">
+        <a class="issue-nav-link" href="2026-12-09.html">
+        <small>Previous issue</small>
+        <strong>← December 09, 2026</strong>
+    </a>
+        <span class="issue-nav-link is-disabled"><small>Next issue</small><strong>Latest published issue</strong></span>
+    </nav>
+    <footer class="issue-footer">
+        <div class="issue-shell issue-footer-inner">
+            <div>
+                <div class="issue-footer-brand">
+<svg aria-hidden="true" viewBox="0 0 64 42" fill="none">
+    <path d="M4 38 24 4l8 14 7-10 21 30H4Z" fill="currentColor"></path>
+    <path d="M28 38c5-9 11-14 18-19-4 1-8 0-11-3 2 7 0 14-7 22Z" fill="var(--warm-white)"></path>
+    <path d="m23 19 4-7 4 8m13 0 3-5 5 7" stroke="var(--warm-white)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+<span>Wilderness Studio</span></div>
+                <p>Wilderness Signal · Daily Hacker News intelligence for AI-native builders.</p>
+            </div>
+            <div class="issue-footer-signature">
+                <strong>Experience leads. AI amplifies.</strong>
+                <a href="https://wildernesstudio.com/" target="_blank" rel="noopener">wildernesstudio.com ↗</a>
+            </div>
+        </div>
+    </footer>
+<!-- ISSUE FOOTER END -->
+</body>
+</html>
