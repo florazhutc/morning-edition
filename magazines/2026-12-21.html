@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Wilderness Signal issue 227, December 21, 2026: Daily Hacker News intelligence for AI-native builders.">
+    <title>Wilderness Signal — December 21, 2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/issue.css">
+</head>
+<body>
+    <!-- ISSUE HEADER START -->
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="issue-site-header">
+        <div class="issue-shell issue-header-inner">
+            <a class="issue-brand" href="https://wildernesstudio.com/" target="_blank" rel="noopener" aria-label="Visit Wilderness Studio">
+
+<svg aria-hidden="true" viewBox="0 0 64 42" fill="none">
+    <path d="M4 38 24 4l8 14 7-10 21 30H4Z" fill="currentColor"></path>
+    <path d="M28 38c5-9 11-14 18-19-4 1-8 0-11-3 2 7 0 14-7 22Z" fill="var(--warm-white)"></path>
+    <path d="m23 19 4-7 4 8m13 0 3-5 5 7" stroke="var(--warm-white)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+
+                <span class="issue-wordmark"><span>Wilderness</span><span>Studio</span></span>
+            </a>
+            <nav class="issue-header-nav" aria-label="Issue navigation">
+                <a href="../index.html">Issue archive</a>
+                <a href="#toc">In this issue</a>
+            </nav>
+        </div>
+    </header>
+    <main id="main-content">
+        <section class="issue-hero" aria-labelledby="issue-title">
+            <div class="issue-shell issue-hero-layout">
+                <div>
+                    <p class="issue-kicker">A Wilderness Studio product · Issue 227</p>
+                    <h1 id="issue-title"><span>Wilderness</span><span>Signal</span></h1>
+                    <svg class="issue-stroke" viewBox="0 0 320 28" preserveAspectRatio="none" aria-hidden="true"><path d="M5 18 C74 5 148 24 226 12 C264 6 291 8 315 5"></path></svg>
+                </div>
+                <div class="issue-date-block">
+                    <span>Monday</span>
+                    <time datetime="2026-12-21">December 21, 2026</time>
+                    <p>Daily Hacker News intelligence for AI-native builders.</p>
+                </div>
+            </div>
+        </section>
+<!-- ISSUE HEADER END -->
+
+    <!-- TABLE OF CONTENTS -->
+    <section class="toc" id="toc" aria-labelledby="toc-title">
+        <h2 class="toc-header" id="toc-title">In This Issue</h2>
+        <nav aria-label="Stories in this issue">
+        <a href="#story-1" class="toc-item">
+            <span class="toc-num">01</span>
+            <span class="toc-title">Researchers Report Claude Falsely Refusing Biology-Adjacent Code</span>
+            <span class="toc-score">1860 pts</span>
+        </a>
+        <a href="#story-2" class="toc-item">
+            <span class="toc-num">02</span>
+            <span class="toc-title">GitHub Repository Emerges to Block Anthropic Web Traffic</span>
+            <span class="toc-score">1585 pts</span>
+        </a>
+        <a href="#story-3" class="toc-item">
+            <span class="toc-num">03</span>
+            <span class="toc-title">Developer Cancels Claude Subscriptions Over Anthropic Policy Shift</span>
+            <span class="toc-score">1500 pts</span>
+        </a>
+        <a href="#story-4" class="toc-item">
+            <span class="toc-num">04</span>
+            <span class="toc-title">TypeScript 7.1 Introduces Native Content Mapper API</span>
+            <span class="toc-score">566 pts</span>
+        </a>
+        <a href="#story-5" class="toc-item">
+            <span class="toc-num">05</span>
+            <span class="toc-title">Cloudflare Blocks Users Attempting to Avoid Browser Fingerprinting</span>
+            <span class="toc-score">752 pts</span>
+        </a>
+        <a href="#story-6" class="toc-item">
+            <span class="toc-num">06</span>
+            <span class="toc-title">Critique of AI Safety Narratives and the Reality of Developer Tools</span>
+            <span class="toc-score">839 pts</span>
+        </a>
+        <a href="#story-7" class="toc-item">
+            <span class="toc-num">07</span>
+            <span class="toc-title">Critical Security Flaw Exposed Live Feed of Gemini Chat Titles</span>
+            <span class="toc-score">808 pts</span>
+        </a>
+        <a href="#story-8" class="toc-item">
+            <span class="toc-num">08</span>
+            <span class="toc-title">Show HN: Canvas Browser – An Infinite Canvas Web Browser for Research</span>
+            <span class="toc-score">470 pts</span>
+        </a>
+        <a href="#story-9" class="toc-item">
+            <span class="toc-num">09</span>
+            <span class="toc-title">Hacker News Predictions for 2027 Anticipate AI Breakthroughs and Software Shifts</span>
+            <span class="toc-score">652 pts</span>
+        </a>
+        <a href="#story-10" class="toc-item">
+            <span class="toc-num">10</span>
+            <span class="toc-title">EY Study Links Unrealized AI Value to Lacking Workflow Redesign</span>
+            <span class="toc-score">298 pts</span>
+        </a></nav>
+    </section>
+
+    <!-- STORIES -->
+
+    <section id="story-1" class="story" style="background:#FAF6F0;">
+        <div class="story-num">1</div>
+        <div class="story-content">
+            <div class="story-category">🔬 Artificial Intelligence</div>
+
+            <h2 class="story-title"><a href="https://news.ycombinator.com/item?id=50968353" target="_blank" rel="noopener">Researchers Report Claude Falsely Refusing Biology-Adjacent Code</a></h2>
+            <div class="story-summary-source">Source: Hacker News post</div>
+        <p class="story-summary">I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well. The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">Researchers and biomedical scientists report that AI models like Claude are increasingly refusing to process legitimate biology-adjacent code and research tasks due to overly aggressive safety safeguards. This creates significant friction for academic and professional use cases, as routine scientific computations are frequently and unpredictably blocked.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News commenters, including researchers and IT staff at academic institutions, corroborated these frustrations, noting that models like Claude have become unreliable for biology, chemistry, and cybersecurity work. Users suspect that providers are aggressively locking down valuable domain capabilities behind strict guardrails or monetization tiers, raising concerns about the impact on scientific research.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>news.ycombinator.com</span>
+        <span>·</span>
+        <span>1860 pts</span>
+        <span>·</span>
+        <span>556 comments</span>
+        <span>·</span>
+        <span>by f6v</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://news.ycombinator.com/item?id=50968353" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50968353" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-2" class="story" style="background:#F5F1EA;">
+        <div class="story-num">2</div>
+        <div class="story-content">
+            <div class="story-category">🤖 AI &amp; Web Scraping</div>
+
+            <h2 class="story-title"><a href="https://github.com/LEXUGE/robotic" target="_blank" rel="noopener">GitHub Repository Emerges to Block Anthropic Web Traffic</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">GitHub - LEXUGE/robotic: Block known Anthropic source networks · GitHub You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">Website owners are increasingly seeking technical countermeasures, such as IP blocking lists and honeypots, to prevent AI companies from scraping their content without permission. This friction highlights a growing tension between content creators protecting their livelihoods and AI firms gathering data for model training.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News commenters shared various strategies for deterring AI scrapers, ranging from IP blocklists and fail2ban rules targeting 404 errors to legal threats like custom licenses. Some users noted the original GitHub repository was removed shortly after gaining traction, while others debated whether businesses could afford to opt out of AI visibility entirely.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>github.com</span>
+        <span>·</span>
+        <span>1585 pts</span>
+        <span>·</span>
+        <span>640 comments</span>
+        <span>·</span>
+        <span>by ashbreaker</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://github.com/LEXUGE/robotic" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50976255" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-3" class="story" style="background:#FBF3F0;">
+        <div class="story-num">3</div>
+        <div class="story-content">
+            <div class="story-category">🤖 Artificial Intelligence</div>
+
+            <h2 class="story-title"><a href="https://verne.sh/goodbye-anthropic/" target="_blank" rel="noopener">Developer Cancels Claude Subscriptions Over Anthropic Policy Shift</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">Congratulations, Anthropic – you just gave me the ick. Since March of 2024, I've spent $5,945.90 and hundreds of hours with you. Today, I'm canceling all of my Claude Ultra subscriptions, exporting my data, and deleting the app. I pay the maximum possible for every AI subscription there is, because access to frontier intelligence is worth more than money. And I've held off on disavowing a provider before, because really, grand gestures rarely change anything.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">High-spending power users are increasingly frustrated by policy shifts and paternalistic safety stances from frontier AI labs. This tension highlights the growing friction between corporate AI governance philosophies and the demands of developers relying on unrestricted access.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News commenters debated the underlying motivations of the protest, noting the author's affiliation with NVIDIA and broader concerns over Anthropic's safety narratives. While some sympathized with the frustration over subscription management and moral paternalism, others criticized the post as engagement-farming noise.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>verne.sh</span>
+        <span>·</span>
+        <span>1500 pts</span>
+        <span>·</span>
+        <span>765 comments</span>
+        <span>·</span>
+        <span>by v_e_r_n_e</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://verne.sh/goodbye-anthropic/" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50983207" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-4" class="story" style="background:#F4F6F0;">
+        <div class="story-num">4</div>
+        <div class="story-content">
+            <div class="story-category">🛠️ Developer Tools</div>
+
+            <h2 class="story-title"><a href="https://colinhacks.com/essays/typescript-content-mappers" target="_blank" rel="noopener">TypeScript 7.1 Introduces Native Content Mapper API</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">TypeScript's new Content Mapper API is a big deal TypeScript's new Content Mapper API is a big deal TypeScript 7.1 is quietly including a feature nobody really saw coming: Content Mappers . It's a true, first-party plugin system built directly into the TypeScript compiler. If you build dev tools of any kind, this is a whole new way to integrate external tools straight into TypeScript projects without LSP hacks or magic.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">TypeScript 7.1 introduces a first-party plugin system called Content Mappers, enabling developers to integrate external tools directly into the compiler without relying on LSP hacks. This feature opens up possibilities for type-safe inline data handling, such as SQL queries and OpenAPI specs, though some developers raise concerns about runtime-to-type drift and API stability in the 7.x branch.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News users discussed exciting use cases like native type-safe SQL and OpenAPI integration—comparing it to Java's Manifold—while debating potential maintenance issues with separating types from runtime code and the shifting role of human developers in an AI-driven ecosystem.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>colinhacks.com</span>
+        <span>·</span>
+        <span>566 pts</span>
+        <span>·</span>
+        <span>149 comments</span>
+        <span>·</span>
+        <span>by colinmcd</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://colinhacks.com/essays/typescript-content-mappers" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50974454" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-5" class="story" style="background:#F8F4EC;">
+        <div class="story-num">5</div>
+        <div class="story-content">
+            <div class="story-category">🛡️ Security</div>
+
+            <h2 class="story-title"><a href="https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg" target="_blank" rel="noopener">Cloudflare Blocks Users Attempting to Avoid Browser Fingerprinting</a></h2>
+            <div class="story-summary-source">Source: Hacker News / Algolia context</div>
+        <p class="story-summary">Community discussion highlights: I have always wondered if randomization of a feature that is based is actually &quot;private&quot; or sensitive to clustering. Yes, you can minimize the fingerprint and have a lot of randomization in the fingerprint itself. However, wouldn't be more okay to use the default ones provided by the browser (or i.e. have a randomize selection of the most popular &quot;features&quot; - canvas - in the browser?)</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">Cloudflare's aggressive bot-mitigation techniques are increasingly flagging standard privacy setups, such as Firefox with extensions or VPNs. This creates a frustrating user experience where legitimate human users are blocked or forced to complete endless challenges simply for protecting their privacy. The reliance on strict fingerprinting checks highlights the growing tension between automated security measures and user privacy rights on the modern web.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News commenters expressed widespread frustration over being locked out of legitimate services like Kagi and general websites while using standard browsers like Firefox combined with privacy extensions, VPNs, or private browsing modes. Many noted that non-standard configurations or anti-fingerprinting measures inadvertently make users look more suspicious to automated systems like Cloudflare and Turnstile, sometimes leading to complete service blocks with no clear recourse for human users.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>lemmy.ml</span>
+        <span>·</span>
+        <span>752 pts</span>
+        <span>·</span>
+        <span>373 comments</span>
+        <span>·</span>
+        <span>by ferfumarma</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50975635" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-6" class="story" style="background:#F0F2F5;">
+        <div class="story-num">6</div>
+        <div class="story-content">
+            <div class="story-category">🤖 AI &amp; Development</div>
+
+            <h2 class="story-title"><a href="https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html" target="_blank" rel="noopener">Critique of AI Safety Narratives and the Reality of Developer Tools</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">It’s already too late | the singularity is nearer It’s funny seeing the latest round of Anthropic doom propaganda. The future is coming fast, it’s very scary, and btw we’re pulling up the ladder so you can’t come. “The diffusion of knowledge publicly is very dangerous” but “our internal models don’t have this restriction” This strategy is getting a little tired.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">Critics point out the hypocrisy in AI labs restricting public model access while utilizing advanced internal capabilities. Meanwhile, practical discussions highlight the tension between raw model capabilities and actual real-world reliability, cost, and edge-case execution.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News commenters debated whether AI tools genuinely threaten software engineering and professional roles. While some shared examples of AI outperforming human professionals, others emphasized that current reliability limitations and UX nuances still require human expertise.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>geohot.github.io</span>
+        <span>·</span>
+        <span>839 pts</span>
+        <span>·</span>
+        <span>770 comments</span>
+        <span>·</span>
+        <span>by aghuang</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50978627" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-7" class="story" style="background:#F7F3EB;">
+        <div class="story-num">7</div>
+        <div class="story-content">
+            <div class="story-category">🔒 Security</div>
+
+            <h2 class="story-title"><a href="https://paul.koeck.dev/writeups/gemini-chat-titles" target="_blank" rel="noopener">Critical Security Flaw Exposed Live Feed of Gemini Chat Titles</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">How I Got a Live Feed of Everyone’s Gemini Chat Titles | Paul Koeck Skip to content Say I know the ID of one of your Gemini chats. That’s roughly what I was trying to figure out. I was poking around gemini.google.com , Google’s AI chat app, doing some pretty standard IDOR checks. Turns out I could skip the whole “say I know the ID” bit.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">A researcher discovered a severe Insecure Direct Object Reference (IDOR) vulnerability in Google's Gemini that exposed a live feed of user chat titles without requiring prior ID knowledge. The incident highlights ongoing concerns regarding how major technology companies allow basic authorization flaws to reach production environments.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News commenters expressed profound shock that a company of Google's stature could miss such a fundamental security oversight, questioning the effectiveness of their QA processes and internal reviews. Users also criticized the relatively low bounty payout given the potential PR disaster and questioned whether corporate accounts were compromised alongside consumer instances.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>paul.koeck.dev</span>
+        <span>·</span>
+        <span>808 pts</span>
+        <span>·</span>
+        <span>198 comments</span>
+        <span>·</span>
+        <span>by sdko</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://paul.koeck.dev/writeups/gemini-chat-titles" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50980867" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-8" class="story" style="background:#F3F0F8;">
+        <div class="story-num">8</div>
+        <div class="story-content">
+            <div class="story-category">🌐 Browsers &amp; Tools</div>
+
+            <h2 class="story-title"><a href="https://news.ycombinator.com/item?id=50975131" target="_blank" rel="noopener">Show HN: Canvas Browser – An Infinite Canvas Web Browser for Research</a></h2>
+            <div class="story-summary-source">Source: Hacker News post</div>
+        <p class="story-summary">Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I'm sharing my little experiment: https://canvasbrowser.io Instead of opening tabs, you open webpages on an infinite canvas. Option+click a link and a new page opens next to its source. You can move pages around, resize them, zoom out to see your entire rabbit hole or hit SPACE to enter &quot;Focus mode&quot; and browse normally. It's free, still suuuper early and currently only available on</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">Traditional linear tab interfaces often cause users to lose context when navigating through deep web research. Canvas Browser addresses this problem by mapping out web pages spatially on an infinite surface, helping users visually trace the origins of their research paths.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News users responded positively to the concept of escaping linear tabs to preserve the context of deep web searches, comparing it to tools like Tree Style Tabs and Tapestries. However, some commenters questioned whether it needed to be a standalone proprietary browser rather than a browser extension or local server, noting that rabbit holes often happen unintentionally rather than by deliberate choice.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>news.ycombinator.com</span>
+        <span>·</span>
+        <span>470 pts</span>
+        <span>·</span>
+        <span>203 comments</span>
+        <span>·</span>
+        <span>by johndamaia</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://news.ycombinator.com/item?id=50975131" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50975131" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-9" class="story" style="background:#F0F5F4;">
+        <div class="story-num">9</div>
+        <div class="story-content">
+            <div class="story-category">🤖 Artificial Intelligence</div>
+
+            <h2 class="story-title"><a href="https://news.ycombinator.com/item?id=50977627" target="_blank" rel="noopener">Hacker News Predictions for 2027 Anticipate AI Breakthroughs and Software Shifts</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">Ask HN: What are your predictions for 2027? Hacker News new | past | comments | ask | show | jobs | submit Ask HN: What are your predictions for 2027? 651 points by csomar 21 hours ago | past | favorite | 1332 comments - Use lists instead of long paragraphs.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">The Hacker News community forecasts significant advancements in local AI hardware, architectural shifts like diffusion LLMs, and rising concerns regarding sophisticated automated scams and security vectors. Contributors also expect continued workforce pressures on developers alongside major mathematical milestones driven by artificial intelligence.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Commenters offered a diverse range of predictions focusing heavily on AI capabilities reaching superhuman levels in specific domains like math, alongside practical fears of AI-driven worms, massive corporate scams, and developer layoffs.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>news.ycombinator.com</span>
+        <span>·</span>
+        <span>652 pts</span>
+        <span>·</span>
+        <span>1333 comments</span>
+        <span>·</span>
+        <span>by csomar</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://news.ycombinator.com/item?id=50977627" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50977627" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-10" class="story" style="background:#EDEBE5;">
+        <div class="story-num">10</div>
+        <div class="story-content">
+            <div class="story-category">🤖 Artificial Intelligence</div>
+
+            <h2 class="story-title"><a href="https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned" target="_blank" rel="noopener">EY Study Links Unrealized AI Value to Lacking Workflow Redesign</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">EY study finds AI is everywhere, but value is lost where work hasn’t been redesigned | EY - Global EY study finds AI is everywhere, but value is lost where work hasn’t been redesigned EY Global Media Relations and Social Media Leader, Consulting and EY-Parthenon AI workplace adoption reaches 95%, but only 35% of employees have seen workflows redesigned around AI 63% of surveyed employees say their organization still needs to redesign how work gets done to realize AI’s full value</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">While workplace adoption of AI has reached 95%, only a minority of organizations have fundamentally redesigned their workflows to capture its value. Employees increasingly find that verifying AI-generated outputs demands as much effort as performing the tasks manually, highlighting a critical efficiency bottleneck.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News commenters strongly resonated with the finding that verification outweighs productivity gains, drawing parallels to software engineering where reviewing AI-generated code or prose is often harder than writing it from scratch. Participants noted that this verification overhead extends to legal and other fields, where fixing a 70% solution often creates more work than starting fresh.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>ey.com</span>
+        <span>·</span>
+        <span>298 pts</span>
+        <span>·</span>
+        <span>182 comments</span>
+        <span>·</span>
+        <span>by nreece</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=50984235" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+
+    <!-- ISSUE FOOTER START -->
+    </main>
+    <nav class="edition-navigation issue-shell" aria-label="Previous and next issues">
+        <a class="issue-nav-link" href="2026-12-20.html">
+        <small>Previous issue</small>
+        <strong>← December 20, 2026</strong>
+    </a>
+        <span class="issue-nav-link is-disabled"><small>Next issue</small><strong>Latest published issue</strong></span>
+    </nav>
+    <footer class="issue-footer">
+        <div class="issue-shell issue-footer-inner">
+            <div>
+                <div class="issue-footer-brand">
+<svg aria-hidden="true" viewBox="0 0 64 42" fill="none">
+    <path d="M4 38 24 4l8 14 7-10 21 30H4Z" fill="currentColor"></path>
+    <path d="M28 38c5-9 11-14 18-19-4 1-8 0-11-3 2 7 0 14-7 22Z" fill="var(--warm-white)"></path>
+    <path d="m23 19 4-7 4 8m13 0 3-5 5 7" stroke="var(--warm-white)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+<span>Wilderness Studio</span></div>
+                <p>Wilderness Signal · Daily Hacker News intelligence for AI-native builders.</p>
+            </div>
+            <div class="issue-footer-signature">
+                <strong>Experience leads. AI amplifies.</strong>
+                <a href="https://wildernesstudio.com/" target="_blank" rel="noopener">wildernesstudio.com ↗</a>
+            </div>
+        </div>
+    </footer>
+<!-- ISSUE FOOTER END -->
+</body>
+</html>
