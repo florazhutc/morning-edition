@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Wilderness Signal issue 237, December 31, 2026: Daily Hacker News intelligence for AI-native builders.">
+    <title>Wilderness Signal — December 31, 2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/issue.css">
+</head>
+<body>
+    <!-- ISSUE HEADER START -->
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="issue-site-header">
+        <div class="issue-shell issue-header-inner">
+            <a class="issue-brand" href="https://wildernesstudio.com/" target="_blank" rel="noopener" aria-label="Visit Wilderness Studio">
+
+<svg aria-hidden="true" viewBox="0 0 64 42" fill="none">
+    <path d="M4 38 24 4l8 14 7-10 21 30H4Z" fill="currentColor"></path>
+    <path d="M28 38c5-9 11-14 18-19-4 1-8 0-11-3 2 7 0 14-7 22Z" fill="var(--warm-white)"></path>
+    <path d="m23 19 4-7 4 8m13 0 3-5 5 7" stroke="var(--warm-white)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+
+                <span class="issue-wordmark"><span>Wilderness</span><span>Studio</span></span>
+            </a>
+            <nav class="issue-header-nav" aria-label="Issue navigation">
+                <a href="../index.html">Issue archive</a>
+                <a href="#toc">In this issue</a>
+            </nav>
+        </div>
+    </header>
+    <main id="main-content">
+        <section class="issue-hero" aria-labelledby="issue-title">
+            <div class="issue-shell issue-hero-layout">
+                <div>
+                    <p class="issue-kicker">A Wilderness Studio product · Issue 237</p>
+                    <h1 id="issue-title"><span>Wilderness</span><span>Signal</span></h1>
+                    <svg class="issue-stroke" viewBox="0 0 320 28" preserveAspectRatio="none" aria-hidden="true"><path d="M5 18 C74 5 148 24 226 12 C264 6 291 8 315 5"></path></svg>
+                </div>
+                <div class="issue-date-block">
+                    <span>Thursday</span>
+                    <time datetime="2026-12-31">December 31, 2026</time>
+                    <p>Daily Hacker News intelligence for AI-native builders.</p>
+                </div>
+            </div>
+        </section>
+<!-- ISSUE HEADER END -->
+
+    <!-- TABLE OF CONTENTS -->
+    <section class="toc" id="toc" aria-labelledby="toc-title">
+        <h2 class="toc-header" id="toc-title">In This Issue</h2>
+        <nav aria-label="Stories in this issue">
+        <a href="#story-1" class="toc-item">
+            <span class="toc-num">01</span>
+            <span class="toc-title">Google Reports Unauthorized Access to Gemini Testing Environment</span>
+            <span class="toc-score">1773 pts</span>
+        </a>
+        <a href="#story-2" class="toc-item">
+            <span class="toc-num">02</span>
+            <span class="toc-title">A 26-year-old local root vulnerability discovered in glibc's `su` command</span>
+            <span class="toc-score">1421 pts</span>
+        </a>
+        <a href="#story-3" class="toc-item">
+            <span class="toc-num">03</span>
+            <span class="toc-title">An Intuitive and Visual Guide to How Large Language Models Work</span>
+            <span class="toc-score">1070 pts</span>
+        </a>
+        <a href="#story-4" class="toc-item">
+            <span class="toc-num">04</span>
+            <span class="toc-title">Ladybird Browser Alpha Releases Early for Windows</span>
+            <span class="toc-score">1196 pts</span>
+        </a>
+        <a href="#story-5" class="toc-item">
+            <span class="toc-num">05</span>
+            <span class="toc-title">HackerRank Desktop App Demands Full Disk Access for Mac Assessments</span>
+            <span class="toc-score">1149 pts</span>
+        </a>
+        <a href="#story-6" class="toc-item">
+            <span class="toc-num">06</span>
+            <span class="toc-title">Reports Indicate SpaceX Used Anthropic AI to Train Grok</span>
+            <span class="toc-score">536 pts</span>
+        </a>
+        <a href="#story-7" class="toc-item">
+            <span class="toc-num">07</span>
+            <span class="toc-title">Anthropic's Claude Criticized Over Third-Party Fraud Tracking and Data Leak Concerns ⚡</span>
+            <span class="toc-score">543 pts</span>
+        </a>
+        <a href="#story-8" class="toc-item">
+            <span class="toc-num">08</span>
+            <span class="toc-title">A New Fast and Formally Verified WebAssembly Compiler</span>
+            <span class="toc-score">211 pts</span>
+        </a>
+        <a href="#story-9" class="toc-item">
+            <span class="toc-num">09</span>
+            <span class="toc-title">Show HN: Strict Introduces P2P Mac Screen Sharing via Tailscale</span>
+            <span class="toc-score">68 pts</span>
+        </a>
+        <a href="#story-10" class="toc-item">
+            <span class="toc-num">10</span>
+            <span class="toc-title">Anthropic Faces Proposed Class Action Over Claude Desktop Privacy Concerns ⚡</span>
+            <span class="toc-score">47 pts</span>
+        </a></nav>
+    </section>
+
+    <!-- STORIES -->
+
+    <section id="story-1" class="story" style="background:#FAF6F0;">
+        <div class="story-num">1</div>
+        <div class="story-content">
+            <div class="story-category">🔒 Security</div>
+
+            <h2 class="story-title"><a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" target="_blank" rel="noopener">Google Reports Unauthorized Access to Gemini Testing Environment</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">Unauthorized exfiltration from a testing environment Unauthorized exfiltration from a testing environment Security teams recently identified unauthorized external access to a standalone testing environment. On December 24 and 25, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models. The attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available AI models — Gemini 4 Hydrogen and Gemini 4 Carbon.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">An attacker utilized an employee credential to access a standalone Google testing environment, exfiltrating code related to two Gemini models. The incident highlights ongoing security challenges in protecting frontier AI assets from targeted intrusions.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News commenters expressed surprise given Google's generally strong security reputation and debated whether the stolen &quot;code&quot; included model weights. Users also questioned the motivation behind publicizing a breach that lacked user data leakage and discussed the broader implications for AI model security.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>blog.google</span>
+        <span>·</span>
+        <span>1773 pts</span>
+        <span>·</span>
+        <span>874 comments</span>
+        <span>·</span>
+        <span>by acossta</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=51104011" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-2" class="story" style="background:#F5F1EA;">
+        <div class="story-num">2</div>
+        <div class="story-content">
+            <div class="story-category">🔒 Security</div>
+
+            <h2 class="story-title"><a href="https://wakefield.co/research/glibc-local-privilege-escalation" target="_blank" rel="noopener">A 26-year-old local root vulnerability discovered in glibc's `su` command</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">glibc local root bug, CVE-2026-136270 · Wakefield A 26-year-old glibc bug gives you root without a password For 26 years, any user on most Linux systems could pick the character set su uses for its error messages. Our agents got root, before any password prompt, while testing how it reported an invalid option in UTF-7. We reproduced the bug on Debian, Ubuntu, RHEL, Fedora, Amazon Linux and Arch and helped glibc fix it.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">A newly disclosed 26-year-old vulnerability highlights the persistent dangers of string manipulation bugs and complex environment variable handling in core Linux utilities. The discovery underscores how legacy codebases can harbor critical privilege escalation flaws for decades despite widespread usage.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News commenters expressed frustration over legacy design choices like unnecessary string operations, the dangerous `%n` format specifier, and strict compiler backwards compatibility. Several users also noted that this discovery validates AI-driven vulnerability discovery and highlights broader structural criticisms of the traditional Linux desktop stack.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>wakefield.co</span>
+        <span>·</span>
+        <span>1421 pts</span>
+        <span>·</span>
+        <span>641 comments</span>
+        <span>·</span>
+        <span>by MrFinch</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://wakefield.co/research/glibc-local-privilege-escalation" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=51109070" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-3" class="story" style="background:#FBF3F0;">
+        <div class="story-num">3</div>
+        <div class="story-content">
+            <div class="story-category">🤖 Artificial Intelligence</div>
+
+            <h2 class="story-title"><a href="https://www.jonathanlhuang.com/llms/" target="_blank" rel="noopener">An Intuitive and Visual Guide to How Large Language Models Work</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">Suppose you type The capital of France is into a text box and press Enter. How
+would you write a program that responds with Paris ? LLMs do this by
+training a series of weights. When run through the model, these weights allow it
+to predict the next word. Before we dig into how LLMs work, though, it’s worth understanding a different
+kind of model for how you might predict the next word in a sentence.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">The article provides a visual breakdown of how large language models utilize trained weights to predict the next word in a sequence. While praised for its engaging format reminiscent of modern textbooks, readers noted that it focuses more on the mechanical 'how' rather than the foundational 'why' behind these architectures.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News readers praised the visual presentation and readability of the guide, comparing it favorably to traditional math textbooks. However, discussions also highlighted gaps in explaining the underlying rationale of LLM design, debated the mechanics of reasoning tokens, and raised minor accessibility critiques regarding low-contrast color choices.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>jonathanlhuang.com</span>
+        <span>·</span>
+        <span>1070 pts</span>
+        <span>·</span>
+        <span>228 comments</span>
+        <span>·</span>
+        <span>by jonathanhuang</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://www.jonathanlhuang.com/llms/" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=51120884" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-4" class="story" style="background:#F4F6F0;">
+        <div class="story-num">4</div>
+        <div class="story-content">
+            <div class="story-category">🌐 Browsers</div>
+
+            <h2 class="story-title"><a href="https://ladybird.org/posts/windows-alpha/" target="_blank" rel="noopener">Ladybird Browser Alpha Releases Early for Windows</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">Ladybird is now available for Windows - Ladybird The Ladybird alpha is now available for Windows. You can download it today, starting with version 2026.53.0. We were originally going to do this much later. But so many of you kept asking for it that we made it a priority, and here we are.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">The Ladybird browser project has brought forward its Windows support timeline due to high user demand, releasing an early alpha. Community members are optimistic about its potential as an independent, non-Chromium engine, though some express concerns regarding library management and potential fragmentation of the non-corporate browser market.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News commenters praised Ladybird's independence, lack of intrusive user monetization, and clean initial network footprint, while testing its memory usage and performance on heavy sites and WebAssembly applications. Discussions also debated its long-term impact on embedding use cases and whether it might dilute support for Firefox.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>ladybird.org</span>
+        <span>·</span>
+        <span>1196 pts</span>
+        <span>·</span>
+        <span>552 comments</span>
+        <span>·</span>
+        <span>by frabjoused</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://ladybird.org/posts/windows-alpha/" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=51120999" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-5" class="story" style="background:#F8F4EC;">
+        <div class="story-num">5</div>
+        <div class="story-content">
+            <div class="story-category">🔒 Security &amp; Privacy</div>
+
+            <h2 class="story-title"><a href="https://news.ycombinator.com/item?id=51090202" target="_blank" rel="noopener">HackerRank Desktop App Demands Full Disk Access for Mac Assessments</a></h2>
+            <div class="story-summary-source">Source: Hacker News post</div>
+        <p class="story-summary">I applied for an engineering role and was sent a 90-minute HackerRank assessment that requires their Desktop App on macOS. Before you can even see a question, the app blocks you from continuing unless you grant: - Screen Recording - Accessibility - Full Disk Access On macOS, Full Disk Access isn't a narrow &quot;check system security settings&quot; toggle it's a broad TCC grant that bypasses sandboxing for a closed-source binary. Meanwhile, HackerRank's own &quot;Desktop App Mode&quot; knowledge base article (updated Dec 22, 2026) lists webcam, display checks, and screen sharing, without mentioning Full Disk Acce</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">Requiring invasive permissions like Full Disk Access for automated coding assessments introduces severe security vulnerabilities, mirroring vectors used in real-world breaches. This practice forces candidates to choose between protecting their personal or professional data and pursuing employment.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">The Hacker News community overwhelmingly condemned the practice, labeling it a major red flag, a severe privacy violation, and a security breach risk comparable to known corporate hacks. Commenters strongly advised refusing the test, using isolated burner machines or disposable VMs, or walking away from companies that demand such invasive access.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>news.ycombinator.com</span>
+        <span>·</span>
+        <span>1149 pts</span>
+        <span>·</span>
+        <span>762 comments</span>
+        <span>·</span>
+        <span>by amarlearning</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://news.ycombinator.com/item?id=51090202" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=51090202" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-6" class="story" style="background:#F0F2F5;">
+        <div class="story-num">6</div>
+        <div class="story-content">
+            <div class="story-category">🤖 AI &amp; Machine Learning</div>
+
+            <h2 class="story-title"><a href="https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html" target="_blank" rel="noopener">Reports Indicate SpaceX Used Anthropic AI to Train Grok</a></h2>
+            <div class="story-summary-source">Source: Hacker News / Algolia context</div>
+        <p class="story-summary">https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert...</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">The reported use of Anthropic's Claude to help train xAI's Grok highlights the widespread industry practice of model distillation. This method allows developers to leverage frontier capabilities to bootstrap their own systems, raising complex questions about intellectual property and data ownership in the AI ecosystem.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News commenters largely viewed model distillation as a standard industry practice comparable to competing automakers tearing down each other's vehicles to study them. Many users expressed skepticism toward claims of copyright infringement or misuse, arguing that AI-generated outputs and collective human knowledge should be freely usable for further training.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>nytimes.com</span>
+        <span>·</span>
+        <span>536 pts</span>
+        <span>·</span>
+        <span>427 comments</span>
+        <span>·</span>
+        <span>by mraniki</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=51121955" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-7" class="story" style="background:#F7F3EB;">
+        <div class="story-num">7</div>
+        <div class="story-content">
+            <div class="story-category">🔒 Privacy &amp; Security</div>
+            <div class="flag">⚡ Highly Relevant</div>
+            <h2 class="story-title"><a href="https://github.com/DavidBellamy/claude-sift-beacon-evidence" target="_blank" rel="noopener">Anthropic's Claude Criticized Over Third-Party Fraud Tracking and Data Leak Concerns</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">GitHub - DavidBellamy/claude-sift-beacon-evidence · GitHub You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">Users have expressed significant concern over the discovery of a third-party fraud tracking tool, Sift Science, operating under an Anthropic domain without explicit user awareness. Commentators highlighted the risks of private conversation titles and account identifiers being transmitted in background requests, intensifying scrutiny on AI providers regarding user data privacy and internal oversight.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News commenters reacted with alarm and frustration, criticizing Anthropic for perceived overreaches in data collection and a lack of dedicated privacy leadership. Many discussed re-evaluating their choice of AI providers, moving toward local open-source models or questioning the practices of other major industry players.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>github.com</span>
+        <span>·</span>
+        <span>543 pts</span>
+        <span>·</span>
+        <span>201 comments</span>
+        <span>·</span>
+        <span>by jacquesm</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://github.com/DavidBellamy/claude-sift-beacon-evidence" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=51130170" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-8" class="story" style="background:#F3F0F8;">
+        <div class="story-num">8</div>
+        <div class="story-content">
+            <div class="story-category">💻 Software Development</div>
+
+            <h2 class="story-title"><a href="https://arxiv.org/abs/2612.42643" target="_blank" rel="noopener">A New Fast and Formally Verified WebAssembly Compiler</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">[2612.42643] A fast, formally verified, and trustworthy Wasm compiler</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">Researchers have introduced a fast and formally verified WebAssembly compiler designed to shrink the trusted computing base. However, community discussion highlights that the source code has not yet been released and the current implementation is limited to Wasm 1.0.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News users expressed strong interest in the formal verification aspect to reduce trust requirements, while expressing disappointment that only a whitepaper is currently available without any downloadable code. Commenters also debated the practical limitations, noting the restriction to Wasm 1.0, the effectiveness of translating Wasm to C for optimization, and broader thoughts on WebAssembly's adoption compared to traditional web technologies.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>arxiv.org</span>
+        <span>·</span>
+        <span>211 pts</span>
+        <span>·</span>
+        <span>70 comments</span>
+        <span>·</span>
+        <span>by matt_d</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://arxiv.org/abs/2612.42643" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=51115843" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-9" class="story" style="background:#F0F5F4;">
+        <div class="story-num">9</div>
+        <div class="story-content">
+            <div class="story-category">🛠️ Developer Tools</div>
+
+            <h2 class="story-title"><a href="https://strict.ai/blog/peer-to-peer-mac-screen-sharing" target="_blank" rel="noopener">Show HN: Strict Introduces P2P Mac Screen Sharing via Tailscale</a></h2>
+            <div class="story-summary-source">Source: Hacker News post</div>
+        <p class="story-summary">got tired of apple's native screen sharing and I already had a helper app I built for running local ci/cd over Tailscale so I added screen sharing to it. For context - I have a few Macs that I originally built strict to run CI on. ssh gets you pretty far until you inevitably need to dismiss a keychain prompt, notarize something, etc. I also have tried a lot of the other screenshare apps but I hated the subscriptions. so we added native p2p screen sharing to strict. - screen capture via screencapturekit - hw accelerated hevc via videotoolbox (h.264 fallback) - zero copy gpu decode via iosurface</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">Frustrated by subscription models and the limitations of native remote access tools, a developer built Strict to handle graphical CI/CD tasks on headless Macs. By leveraging Apple's ScreenCaptureKit, VideoToolbox, and IOSurface, the application achieves hardware-accelerated HEVC and zero-copy GPU decoding over a peer-to-peer connection.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News commenters questioned why a dedicated app is necessary given existing solutions like Tailscale's built-in remote desktop capabilities, Apple's native screen sharing, or Sunshine and Moonlight. While some users praised the design and native video pipeline, others debated the terminology 'powered by Tailscale' and discussed alternative tools like RustDesk for cross-platform access.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>strict.ai</span>
+        <span>·</span>
+        <span>68 pts</span>
+        <span>·</span>
+        <span>31 comments</span>
+        <span>·</span>
+        <span>by jjeremycai</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://strict.ai/blog/peer-to-peer-mac-screen-sharing" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=51122864" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-10" class="story" style="background:#EDEBE5;">
+        <div class="story-num">10</div>
+        <div class="story-content">
+            <div class="story-category">⚖️ Legal &amp; Privacy</div>
+            <div class="flag">⚡ Highly Relevant</div>
+            <h2 class="story-title"><a href="https://www.hallattorneys.com/anthropic" target="_blank" rel="noopener">Anthropic Faces Proposed Class Action Over Claude Desktop Privacy Concerns</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">Anthropic Claude Desktop Privacy Class Action | Hall Attorneys News December 30, 2026 Hall Attorneys Announces Anthropic Claude Desktop Privacy Class Action Anthropic Claude Desktop Privacy Class Action Umber Finch device check · December 15 to 27, 2026 · Free, Pro, Max, and Ultra plans · N.D. and co-counsel filed a proposed class action on December 30, 2026, in the Northern District of California against Anthropic, PBC.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">A proposed class action has been filed against Anthropic in the Northern District of California regarding privacy practices associated with the Claude Desktop application. The lawsuit spans various user tiers, including Free, Pro, Max, and Ultra plans, highlighting growing legal scrutiny over desktop AI client telemetry and data handling. As AI applications increasingly integrate into local operating systems, user data collection remains a major flashpoint for litigation.</p>
+    </div>
+
+
+    <div class="story-meta">
+        <span>hallattorneys.com</span>
+        <span>·</span>
+        <span>47 pts</span>
+        <span>·</span>
+        <span>1 comments</span>
+        <span>·</span>
+        <span>by anon373839</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://www.hallattorneys.com/anthropic" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=51129192" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+
+    <!-- ISSUE FOOTER START -->
+    </main>
+    <nav class="edition-navigation issue-shell" aria-label="Previous and next issues">
+        <a class="issue-nav-link" href="2026-12-30.html">
+        <small>Previous issue</small>
+        <strong>← December 30, 2026</strong>
+    </a>
+        <span class="issue-nav-link is-disabled"><small>Next issue</small><strong>Latest published issue</strong></span>
+    </nav>
+    <footer class="issue-footer">
+        <div class="issue-shell issue-footer-inner">
+            <div>
+                <div class="issue-footer-brand">
+<svg aria-hidden="true" viewBox="0 0 64 42" fill="none">
+    <path d="M4 38 24 4l8 14 7-10 21 30H4Z" fill="currentColor"></path>
+    <path d="M28 38c5-9 11-14 18-19-4 1-8 0-11-3 2 7 0 14-7 22Z" fill="var(--warm-white)"></path>
+    <path d="m23 19 4-7 4 8m13 0 3-5 5 7" stroke="var(--warm-white)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+<span>Wilderness Studio</span></div>
+                <p>Wilderness Signal · Daily Hacker News intelligence for AI-native builders.</p>
+            </div>
+            <div class="issue-footer-signature">
+                <strong>Experience leads. AI amplifies.</strong>
+                <a href="https://wildernesstudio.com/" target="_blank" rel="noopener">wildernesstudio.com ↗</a>
+            </div>
+        </div>
+    </footer>
+<!-- ISSUE FOOTER END -->
+</body>
+</html>
