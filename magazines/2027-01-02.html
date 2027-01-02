@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Wilderness Signal issue 239, January 02, 2027: Daily Hacker News intelligence for AI-native builders.">
+    <title>Wilderness Signal — January 02, 2027</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/issue.css">
+</head>
+<body>
+    <!-- ISSUE HEADER START -->
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="issue-site-header">
+        <div class="issue-shell issue-header-inner">
+            <a class="issue-brand" href="https://wildernesstudio.com/" target="_blank" rel="noopener" aria-label="Visit Wilderness Studio">
+
+<svg aria-hidden="true" viewBox="0 0 64 42" fill="none">
+    <path d="M4 38 24 4l8 14 7-10 21 30H4Z" fill="currentColor"></path>
+    <path d="M28 38c5-9 11-14 18-19-4 1-8 0-11-3 2 7 0 14-7 22Z" fill="var(--warm-white)"></path>
+    <path d="m23 19 4-7 4 8m13 0 3-5 5 7" stroke="var(--warm-white)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+
+                <span class="issue-wordmark"><span>Wilderness</span><span>Studio</span></span>
+            </a>
+            <nav class="issue-header-nav" aria-label="Issue navigation">
+                <a href="../index.html">Issue archive</a>
+                <a href="#toc">In this issue</a>
+            </nav>
+        </div>
+    </header>
+    <main id="main-content">
+        <section class="issue-hero" aria-labelledby="issue-title">
+            <div class="issue-shell issue-hero-layout">
+                <div>
+                    <p class="issue-kicker">A Wilderness Studio product · Issue 239</p>
+                    <h1 id="issue-title"><span>Wilderness</span><span>Signal</span></h1>
+                    <svg class="issue-stroke" viewBox="0 0 320 28" preserveAspectRatio="none" aria-hidden="true"><path d="M5 18 C74 5 148 24 226 12 C264 6 291 8 315 5"></path></svg>
+                </div>
+                <div class="issue-date-block">
+                    <span>Saturday</span>
+                    <time datetime="2027-01-02">January 02, 2027</time>
+                    <p>Daily Hacker News intelligence for AI-native builders.</p>
+                </div>
+            </div>
+        </section>
+<!-- ISSUE HEADER END -->
+
+    <!-- TABLE OF CONTENTS -->
+    <section class="toc" id="toc" aria-labelledby="toc-title">
+        <h2 class="toc-header" id="toc-title">In This Issue</h2>
+        <nav aria-label="Stories in this issue">
+        <a href="#story-1" class="toc-item">
+            <span class="toc-num">01</span>
+            <span class="toc-title">River AI Releases River-1-Base, a 2.66-Trillion-Parameter Open-Weight Model</span>
+            <span class="toc-score">1120 pts</span>
+        </a>
+        <a href="#story-2" class="toc-item">
+            <span class="toc-num">02</span>
+            <span class="toc-title">The frustrations of Show HN in the AI age</span>
+            <span class="toc-score">405 pts</span>
+        </a>
+        <a href="#story-3" class="toc-item">
+            <span class="toc-num">03</span>
+            <span class="toc-title">The Last Shelf Project Seeks to Decentralize Anna's Archive via Torrents</span>
+            <span class="toc-score">1064 pts</span>
+        </a>
+        <a href="#story-4" class="toc-item">
+            <span class="toc-num">04</span>
+            <span class="toc-title">Localhost features automatic subdomains resolving to 127.0.0.1</span>
+            <span class="toc-score">978 pts</span>
+        </a>
+        <a href="#story-5" class="toc-item">
+            <span class="toc-num">05</span>
+            <span class="toc-title">Developers discuss strategies and tools to prevent AI vendor lock-in</span>
+            <span class="toc-score">591 pts</span>
+        </a>
+        <a href="#story-6" class="toc-item">
+            <span class="toc-num">06</span>
+            <span class="toc-title">Hacker News Discussion on Career Shifts Post-AI Replacement</span>
+            <span class="toc-score">569 pts</span>
+        </a>
+        <a href="#story-7" class="toc-item">
+            <span class="toc-num">07</span>
+            <span class="toc-title">TRELLIS.3 Introduced as a Unified 3D Generation Model for the Agent Era</span>
+            <span class="toc-score">818 pts</span>
+        </a>
+        <a href="#story-8" class="toc-item">
+            <span class="toc-num">08</span>
+            <span class="toc-title">Silicon Valley's AI Obsession Parallels Religious Dogma</span>
+            <span class="toc-score">459 pts</span>
+        </a>
+        <a href="#story-9" class="toc-item">
+            <span class="toc-num">09</span>
+            <span class="toc-title">Amazon Toy Phone Discovered Sending Hidden Data Texts</span>
+            <span class="toc-score">360 pts</span>
+        </a>
+        <a href="#story-10" class="toc-item">
+            <span class="toc-num">10</span>
+            <span class="toc-title">App store data suggests software development faces a demand bottleneck rather than a supply shortage</span>
+            <span class="toc-score">630 pts</span>
+        </a></nav>
+    </section>
+
+    <!-- STORIES -->
+
+    <section id="story-1" class="story" style="background:#FAF6F0;">
+        <div class="story-num">1</div>
+        <div class="story-content">
+            <div class="story-category">🤖 AI &amp; Machine Learning</div>
+
+            <h2 class="story-title"><a href="https://river.ai/river-1-base" target="_blank" rel="noopener">River AI Releases River-1-Base, a 2.66-Trillion-Parameter Open-Weight Model</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">Introducing River-1-Base: Beyond Frontier Efficiency — River Introducing River-1-Base Open-Weight Pretraining Beyond Frontier Efficiency Today we are releasing River-1-Base , a 2.66-trillion-parameter open-weight foundation model that activates 52.8B parameters per token (50× sparsity) with a native 1M-token context . Built end-to-end by a team of 4 in ~60 days on NVIDIA GB300 GPUs at unprecedented training efficiency (57% MFU) , River-1-Base outperforms base and post-trained models built with 2× to 10× more pretraining compute. Developed in the United States, River-1-Base advances two core goals at River:</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">River-1-Base achieves high training efficiency and a native 1M-token context by utilizing a sparse architecture that activates 52.8B parameters per token. Built in roughly 60 days by a small team, the model demonstrates that extreme scale and high efficiency can be achieved outside of major incumbent labs.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News commenters expressed surprise at the sudden emergence of River AI and its massive scale, while questioning the competitive dynamics against major labs like OpenAI and Anthropic. Users discussed the licensing terms requiring the retention of the 'River' name, the challenges of running such massive open-weight models, and the broader implications for the open-source AI ecosystem.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>river.ai</span>
+        <span>·</span>
+        <span>1120 pts</span>
+        <span>·</span>
+        <span>269 comments</span>
+        <span>·</span>
+        <span>by jasondavies</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://river.ai/river-1-base" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=51136885" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-2" class="story" style="background:#F5F1EA;">
+        <div class="story-num">2</div>
+        <div class="story-content">
+            <div class="story-category">🛠 Developer Tooling</div>
+
+            <h2 class="story-title"><a href="https://timjansen.id/p/feed/post/21" target="_blank" rel="noopener">The frustrations of Show HN in the AI age</a></h2>
+            <p class="story-summary story-summary-unavailable">Summary unavailable. Read the original source for details.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">Systems-level performance optimization remains a high-leverage skill. Understanding memory management patterns — even at a conceptual level — helps you make better architectural decisions. Consider whether these techniques apply to any performance-critical paths in your current projects.</p>
+    </div>
+
+
+    <div class="story-meta">
+        <span>timjansen.id</span>
+        <span>·</span>
+        <span>405 pts</span>
+        <span>·</span>
+        <span>240 comments</span>
+        <span>·</span>
+        <span>by tjansen</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://timjansen.id/p/feed/post/21" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=51147905" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-3" class="story" style="background:#FBF3F0;">
+        <div class="story-num">3</div>
+        <div class="story-content">
+            <div class="story-category">📚 Open Source &amp; Data Preservation</div>
+
+            <h2 class="story-title"><a href="https://thelastshelf.org/" target="_blank" rel="noopener">The Last Shelf Project Seeks to Decentralize Anna's Archive via Torrents</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">The Last Shelf: keep what you read, share what you keep Help preserve a piece of human literature. Search 157 million books and papers, and download only the one you want. How much disk space can you lend them? Libraries share their books in big bundles called torrents.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">The Last Shelf initiative attempts to distribute the vast repository of Anna's Archive across peer-to-peer torrent networks to ensure long-term literature preservation. However, the project highlights ongoing tensions between decentralized data hoarding and the legal liabilities faced by individual seeders.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News readers debated the practical challenges of the project, including data duplication, massive file sizes, and poor catalog reliability. While some users recommended seeding via cheap seedboxes or matching past downloads with fresh torrents, others expressed deep concern over the personal legal risks associated with sharing pirated books.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>thelastshelf.org</span>
+        <span>·</span>
+        <span>1064 pts</span>
+        <span>·</span>
+        <span>236 comments</span>
+        <span>·</span>
+        <span>by rzk</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://thelastshelf.org/" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=51137492" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-4" class="story" style="background:#F4F6F0;">
+        <div class="story-num">4</div>
+        <div class="story-content">
+            <div class="story-category">🌐 Web Development</div>
+
+            <h2 class="story-title"><a href="https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/" target="_blank" rel="noopener">Localhost features automatic subdomains resolving to 127.0.0.1</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">localhost has automatic subdomains - Michal Charemza Something I only found out recently: localhost has automatic subdomains that all resolve to 127.0.0.1 . For example, anything.localhost , or you can even go deeper and have many.nested.subdomains.localhost . This is particularly handy for development of non-trivial web apps/sites/services that might involve a few different domains – not only because you don't have to tinker with /etc/hosts , but because browsers treat these domains as secure, even without HTTPS. So everything &quot;just works&quot; as it would if accessed over HTTPS.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">Localhost subdomains provide a convenient way for developers to test multi-domain applications without modifying the /etc/hosts file. Additionally, browsers automatically treat these domains as secure contexts, enabling features that typically require HTTPS even during local testing.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News commenters noted that using subdomains solves the issue of port-shared cookies that occur with plain localhost URLs. However, users debated whether OS-level support or browser behavior is primarily responsible for resolution, while also sharing alternative local development techniques like utilizing the 127.0.0.0/8 range or tailscale.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>charemza.name</span>
+        <span>·</span>
+        <span>978 pts</span>
+        <span>·</span>
+        <span>214 comments</span>
+        <span>·</span>
+        <span>by michalc</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=51146184" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-5" class="story" style="background:#F8F4EC;">
+        <div class="story-num">5</div>
+        <div class="story-content">
+            <div class="story-category">🤖 Artificial Intelligence</div>
+
+            <h2 class="story-title"><a href="https://news.ycombinator.com/item?id=51147014" target="_blank" rel="noopener">Developers discuss strategies and tools to prevent AI vendor lock-in</a></h2>
+            <div class="story-summary-source">Source: Hacker News post</div>
+        <p class="story-summary">If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster. Furthermore, there is also a tremendous amount of volatility in the market. More capable models are being introduced every few weeks, there's talk of banning open weight models and then there's the omnipresent specter of a mass wave of bankruptcies i</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">As reliance on AI coding agents grows, developers are increasingly concerned about market volatility and vendor instability. To mitigate these risks, many are adopting open-source alternatives, building custom harnesses, and maintaining rigorous architectural independence.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News users emphasized building custom harnesses rather than relying on proprietary cloud agents, noting that basic engineering discipline and the use of git worktrees make model switching relatively straightforward. Some commenters also pointed out that because migrations are primarily software tasks, AI agents themselves can assist in moving between providers.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>news.ycombinator.com</span>
+        <span>·</span>
+        <span>591 pts</span>
+        <span>·</span>
+        <span>523 comments</span>
+        <span>·</span>
+        <span>by newswangerd</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://news.ycombinator.com/item?id=51147014" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=51147014" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-6" class="story" style="background:#F0F2F5;">
+        <div class="story-num">6</div>
+        <div class="story-content">
+            <div class="story-category">🤖 Artificial Intelligence</div>
+
+            <h2 class="story-title"><a href="https://news.ycombinator.com/item?id=51146328" target="_blank" rel="noopener">Hacker News Discussion on Career Shifts Post-AI Replacement</a></h2>
+            <div class="story-summary-source">Source: Hacker News post</div>
+        <p class="story-summary">Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">The Hacker News community remains divided on whether AI will truly replace software engineers, with some arguing that knowledge work and vague client requirements insulate the profession. Others express deep anxiety about a broader displacement of white-collar labor, suggesting that reskilling might be futile if automation rapidly encompasses all industries.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Commenters offered a mix of skeptical dismissal of total AI replacement, pragmatic views on the difficulty of translating vague human requirements into code, and dark humor regarding alternative careers like manual labor, farming, or guerrilla warfare.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>news.ycombinator.com</span>
+        <span>·</span>
+        <span>569 pts</span>
+        <span>·</span>
+        <span>1109 comments</span>
+        <span>·</span>
+        <span>by DGAP</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://news.ycombinator.com/item?id=51146328" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=51146328" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-7" class="story" style="background:#F7F3EB;">
+        <div class="story-num">7</div>
+        <div class="story-content">
+            <div class="story-category">🤖 AI &amp; 3D Generation</div>
+
+            <h2 class="story-title"><a href="https://microsoft.github.io/TRELLIS.3/" target="_blank" rel="noopener">TRELLIS.3 Introduced as a Unified 3D Generation Model for the Agent Era</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">TRELLIS.3: A Unified 3D Generation Model for the Agent Era Skip to article An agent inspects the current geometry, decides what to change, and invokes TRELLIS.3 to generate or modify the selected region. Each result becomes the starting point for the next operation. Add clay renders, close-ups, or other views to see how each changes the shape and surface details. Change the target region and its conditions to edit local geometry, create standalone parts, or generate a whole object with the same model.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">TRELLIS.3 introduces an iterative approach to 3D asset creation, allowing agents to inspect geometry, modify targeted regions, and build complex models sequentially. While these generative models show immense promise for rapid prototyping and game development workflows, developers note that raw outputs often require cleanup to achieve game-ready topology.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News commenters shared practical use cases ranging from customized holiday gifts to experimental battle royale games featuring prompt-generated skins. However, users highlighted common friction points, including the lack of immediate pretrained weights, high polygon counts, and the need for robust post-processing pipelines to make AI-generated 3D models usable in production.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>microsoft.github.io</span>
+        <span>·</span>
+        <span>818 pts</span>
+        <span>·</span>
+        <span>253 comments</span>
+        <span>·</span>
+        <span>by lasajar</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://microsoft.github.io/TRELLIS.3/" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=51148915" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-8" class="story" style="background:#F3F0F8;">
+        <div class="story-num">8</div>
+        <div class="story-content">
+            <div class="story-category">🤖 Artificial Intelligence</div>
+
+            <h2 class="story-title"><a href="https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/" target="_blank" rel="noopener">Silicon Valley's AI Obsession Parallels Religious Dogma</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">Silicon Valley’s Obsession With AI Looks a Lot Like Religion | The MIT Press Reader</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">The cultural framing of artificial intelligence in Silicon Valley increasingly mirrors theological systems, complete with doctrines of ultimate transformation and existential fervor. Critics argue that treating technology through a religious lens oversimplifies both the technical realities of machine learning and the nuanced definitions of actual spiritual practices.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News readers debated the validity of comparing tech enthusiasm to religion, with some pointing out the irony in the article's conclusion advocating for human-centric values. Others argued that calling tech trends &quot;religions&quot; is a facile take that underestimates both the impact of AI and the complexity of genuine religious frameworks.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>thereader.mitpress.mit.edu</span>
+        <span>·</span>
+        <span>459 pts</span>
+        <span>·</span>
+        <span>404 comments</span>
+        <span>·</span>
+        <span>by kordlessagain</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=51147543" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-9" class="story" style="background:#F0F5F4;">
+        <div class="story-num">9</div>
+        <div class="story-content">
+            <div class="story-category">🔒 Security &amp; Privacy</div>
+
+            <h2 class="story-title"><a href="https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home" target="_blank" rel="noopener">Amazon Toy Phone Discovered Sending Hidden Data Texts</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">A Toy Phone That Knows How to Phone Home · Aaddrick Williams Skip to content</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">The discovery of a hidden text-sending program in an Amazon toy smartphone highlights the growing risks of repurposed generic hardware in consumer goods. Commentators speculate that the behavior may stem from leftover Android firmware or copied code rather than a targeted surveillance operation, yet it underscores the lack of software transparency in low-cost electronics.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News commenters debated whether the hidden code was an intentional malicious feature or an accidental byproduct of reusing generic Android boards and firmware intended for other devices. Many users compared the concept of giving a child a smartphone toy to gifting a &quot;candy cigarette,&quot; expressing broader cultural concern over early childhood device addiction.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>aaddrick.com</span>
+        <span>·</span>
+        <span>360 pts</span>
+        <span>·</span>
+        <span>119 comments</span>
+        <span>·</span>
+        <span>by felineflock</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=51144190" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+    <section id="story-10" class="story" style="background:#EDEBE5;">
+        <div class="story-num">10</div>
+        <div class="story-content">
+            <div class="story-category">📱 Mobile &amp; App Development</div>
+
+            <h2 class="story-title"><a href="https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/" target="_blank" rel="noopener">App store data suggests software development faces a demand bottleneck rather than a supply shortage</a></h2>
+            <div class="story-summary-source">Source: original article</div>
+        <p class="story-summary">What If The Bottleneck Is Software Demand, Not Supply? App store data shows a very interesting experiment’s underway. We’d been arguing for decades that software development – expensive and uncertain and slow as it has been – suffered from a supply-side bottleneck. If we could just speed up the creation of software and make it cheaper, the unmet demand would happily eat up our extra capacity. What app store data’s showing, though, is that as additions have been accelerating, demand has barely moved.</p>
+
+    <div class="story-insight">
+        <div class="story-insight-label">Actionable Insight</div>
+        <p class="story-insight-text">For decades, the software industry assumed that accelerating production and lowering costs would naturally satisfy a vast backlog of unmet demand. However, recent app store metrics indicate that surging software output has not been matched by equivalent growth in consumer demand. This challenges the long-held premise that coding speed is the primary limiting factor in software economics.</p>
+    </div>
+
+    <div class="story-community">
+        <div class="story-community-label">Community Voice</div>
+        <p class="story-community-text">Hacker News commenters noted that the core issue is not a shortage of code, but a lack of genuine problem-solving and distinct utility, as app stores are increasingly flooded with low-quality clones and redundant tools. Participants emphasized that while consumer and mobile markets suffer from saturation and device fatigue, B2B software continues to thrive by offering clear efficiency gains. Furthermore, many argued that the true bottleneck has historically been business decision-making and product uniqueness rather than technical output.</p>
+    </div>
+
+    <div class="story-meta">
+        <span>codemanship.wordpress.com</span>
+        <span>·</span>
+        <span>630 pts</span>
+        <span>·</span>
+        <span>543 comments</span>
+        <span>·</span>
+        <span>by lokicik</span>
+    </div>
+
+    <div class="story-links">
+        <a href="https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/" target="_blank" rel="noopener" class="story-link">Read Source →</a>
+        <a href="https://news.ycombinator.com/item?id=51147917" target="_blank" rel="noopener" class="story-link">HN Discussion →</a>
+    </div>
+        </div>
+    </section>
+
+    <!-- ISSUE FOOTER START -->
+    </main>
+    <nav class="edition-navigation issue-shell" aria-label="Previous and next issues">
+        <a class="issue-nav-link" href="2027-01-01.html">
+        <small>Previous issue</small>
+        <strong>← January 01, 2027</strong>
+    </a>
+        <span class="issue-nav-link is-disabled"><small>Next issue</small><strong>Latest published issue</strong></span>
+    </nav>
+    <footer class="issue-footer">
+        <div class="issue-shell issue-footer-inner">
+            <div>
+                <div class="issue-footer-brand">
+<svg aria-hidden="true" viewBox="0 0 64 42" fill="none">
+    <path d="M4 38 24 4l8 14 7-10 21 30H4Z" fill="currentColor"></path>
+    <path d="M28 38c5-9 11-14 18-19-4 1-8 0-11-3 2 7 0 14-7 22Z" fill="var(--warm-white)"></path>
+    <path d="m23 19 4-7 4 8m13 0 3-5 5 7" stroke="var(--warm-white)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+<span>Wilderness Studio</span></div>
+                <p>Wilderness Signal · Daily Hacker News intelligence for AI-native builders.</p>
+            </div>
+            <div class="issue-footer-signature">
+                <strong>Experience leads. AI amplifies.</strong>
+                <a href="https://wildernesstudio.com/" target="_blank" rel="noopener">wildernesstudio.com ↗</a>
+            </div>
+        </div>
+    </footer>
+<!-- ISSUE FOOTER END -->
+</body>
+</html>
